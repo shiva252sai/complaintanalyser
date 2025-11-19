@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicSense AI</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Inter", sans-serif;
+            background: #f4f8fb;
+            color: #222;
+            overflow-x: hidden;
+            animation: fadeIn 0.7s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        header {
+            background: #0c5c78;
+            padding: 18px 45px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+        }
+
+        .container {
+            max-width: 780px;
+            margin: 60px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #0c5c78;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 18px;
+            border: 2px solid #d9e2e8;
+            border-radius: 12px;
+            font-size: 16px;
+            height: 160px;
+            outline: none;
+            resize: vertical;
+            transition: 0.25s ease;
+        }
+
+        textarea:focus {
+            border-color: #0c5c78;
+            box-shadow: 0 0 10px rgba(12, 92, 120, 0.25);
+        }
+
+        button {
+            margin-top: 25px;
+            width: 100%;
+            padding: 16px;
+            border: none;
+            font-size: 19px;
+            border-radius: 12px;
+            background: #0c5c78;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s ease;
+            font-weight: 600;
+            letter-spacing: 0.7px;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0px 4px 20px rgba(12,92,120,0.3);
+        }
+
+        .output-box {
+            background: #f2f7fa;
+            padding: 20px;
+            border-radius: 14px;
+            margin-top: 20px;
+            border-left: 6px solid #0c5c78;
+            opacity: 1; /* CHANGED from 0 to 1 */
+            animation: slideUp 0.6s ease forwards;
+            min-height: 50px;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(14px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .floating { animation: floating 3s ease-in-out infinite; }
+
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .label {
+            font-weight: 600;
+            color: #0c5c78;
+            margin-right: 6px;
+        }
+
+        .urgency-low { color: #2e7d32; font-weight: bold; }
+        .urgency-medium { color: #f9a825; font-weight: bold; }
+        .urgency-high { color: #c62828; font-weight: bold; }
+        
+        /* Debug: make output values bold and larger */
+        #department, #severity, #urgency {
+            font-weight: bold;
+            font-size: 18px;
+            color: #0c5c78;
+        }
+
+        #outputs { 
+            display: none; /* stays hidden until predict() runs */
+        }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+            font-size: 18px;
+            color: #0c5c78;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Complaint Analyzer</h1>
+</header>
+
+<div class="container">
+    <h2>AI-Powered Complaint Analysis</h2>
+    <p>Enter your complaint below and watch the AI analyze it instantly.</p>
+
+    <textarea id="complaint" placeholder="Eg: Drainage overflow near my house for the past 2 days..."></textarea>
+
+    <button onclick="predict()">Analyze Complaint</button>
+
+    <div id="loading" class="loading" style="display:none;">⏳ Analyzing Complaint...</div>
+
+    <div id="outputs">
+        <div class="output-box floating" id="box1">
+            <span class="label">Department:</span>
+            <span id="department"></span>
+        </div>
+
+        <div class="output-box floating" id="box2">
+            <span class="label">Severity Level:</span>
+            <span id="severity"></span>
+        </div>
+
+        <div class="output-box floating" id="box3">
+            <span class="label">Urgency Score:</span>
+            <span id="urgency"></span>
+        </div>
+    </div>
+</div>
+
+
+<script>
+async function predict() {
+    try {
+        console.log("[UI] predict() called");
+        
+        const complaintEl = document.getElementById("complaint");
+        const loadingEl = document.getElementById("loading");
+        const outputsEl = document.getElementById("outputs");
+        const deptEl = document.getElementById("department");
+        const sevEl = document.getElementById("severity");
+        const urgEl = document.getElementById("urgency");
+
+        const text = (complaintEl && complaintEl.value || "").trim();
+        if (text.length < 5) {
+            alert("Please enter a valid complaint.");
+            return;
+        }
+
+        loadingEl.style.display = "block";
+        outputsEl.style.display = "none";
+
+        console.log("[UI] sending complaint:", text);
+
+        const resp = await fetch("/analyze", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ complaint: text })
+        });
+
+        console.log("[UI] response status:", resp.status);
+
+        const data = await resp.json();
+        console.log("[UI] response data:", data);
+
+        if (!resp.ok) {
+            const msg = data.error || data.detail || "Server error";
+            alert("Server error: " + msg);
+            return;
+        }
+
+        const department = data.department || "(no department)";
+        const severity = data.severity || "(no severity)";
+        const urgency_score = data.urgency_score !== undefined ? data.urgency_score : "(no urgency)";
+
+        console.log("[UI] extracted values:", { department, severity, urgency_score });
+
+        console.log("[UI] updating DOM...");
+        deptEl.textContent = department;
+        sevEl.textContent = severity;
+        urgEl.textContent = String(urgency_score);
+
+        urgEl.classList.remove("urgency-low", "urgency-medium", "urgency-high");
+        const score = parseFloat(urgency_score);
+        if (!isNaN(score)) {
+            if (score <= 3) urgEl.classList.add("urgency-low");
+            else if (score <= 6) urgEl.classList.add("urgency-medium");
+            else urgEl.classList.add("urgency-high");
+        }
+
+        outputsEl.style.display = "block";
+        console.log("[UI] outputs displayed");
+
+        // Scroll to results
+        outputsEl.scrollIntoView({ behavior: "smooth", block: "center" });
+        console.log("[UI] scrolled to results");
+
+    } catch (err) {
+        console.error("[UI] error caught:", err);
+        alert("Request failed: " + (err.message || String(err)));
+    } finally {
+        const loadingEl = document.getElementById("loading");
+        if (loadingEl) loadingEl.style.display = "none";
+    }
+}
+</script>
+</body>
+</html>
