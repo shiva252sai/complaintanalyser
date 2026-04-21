@@ -10,20 +10,42 @@
         {% endfor %}
       {% endif %}
     {% endwith %}
+    <span class="hero-kicker">Municipal Citizen Service</span>
     <h1>Smart City Civil Complaint Management System</h1>
-    <p>Citizens submit civic issues, the ML module predicts department, severity, and urgency, and municipal officers track every complaint through resolution.</p>
+    <p>Register civic issues, receive automated department routing, and track official action from submission to resolution through a transparent municipal workflow.</p>
     <div class="actions">
-      <a class="button" href="{{ url_for('register') }}">Register as Citizen</a>
-      <a class="button secondary" href="{{ url_for('login') }}">Login</a>
+      <a class="button" href="{{ url_for('register') }}">Register a Complaint</a>
+      <a class="button secondary" href="{{ url_for('login') }}">Login to Portal</a>
     </div>
   </div>
 </section>
+
+<div class="notice-band">
+  <div class="wrap">
+    <strong>Public notice:</strong>
+    <span>For emergency services, contact the appropriate emergency helpline. This portal is for civic complaint registration and tracking.</span>
+  </div>
+</div>
+
 <main class="wrap">
   <div class="grid cards">
-    <div class="stat"><span class="muted">ML Routing</span><strong>3</strong><span>Department, severity, urgency</span></div>
-    <div class="stat"><span class="muted">Roles</span><strong>3</strong><span>Citizen, officer, admin</span></div>
-    <div class="stat"><span class="muted">Workflow</span><strong>5</strong><span>Trackable complaint states</span></div>
-    <div class="stat"><span class="muted">Demo Login</span><strong>Ready</strong><span>Seeded admin and officers</span></div>
+    <div class="stat"><span class="muted">Automated Routing</span><strong>ML</strong><span>Department, severity, and urgency prediction</span></div>
+    <div class="stat"><span class="muted">Citizen Service</span><strong>24x7</strong><span>Online complaint registration</span></div>
+    <div class="stat"><span class="muted">Workflow States</span><strong>5</strong><span>Submission through resolution</span></div>
+    <div class="stat"><span class="muted">Departments</span><strong>5</strong><span>Water, roads, sanitation, health, electricity</span></div>
+  </div>
+
+  <div class="grid two" style="margin-top: 20px;">
+    <section class="panel">
+      <h2>Citizen Services</h2>
+      <p>Citizens can create an account, submit civic complaints with location details, view ML-based classification, and monitor the current status with update history.</p>
+      <a class="button" href="{{ url_for('register') }}">Citizen Registration</a>
+    </section>
+    <section class="panel">
+      <h2>Department Access</h2>
+      <p>Municipal officers and administrators can review assigned complaints, update field progress, reassign cases, and view department-wise monitoring reports.</p>
+      <a class="button secondary" href="{{ url_for('login') }}">Officer/Admin Login</a>
+    </section>
   </div>
 </main>
 {% endblock %}

@@ -1,0 +1,88 @@
+SMART CITY CIVIL COMPLAINT MANAGEMENT SYSTEM
+Run Instructions
+
+This project uses Flask as the backend and Flask templates as the frontend.
+You do not need to run frontend and backend separately.
+
+Project root:
+C:\Users\SHIVA\Downloads\complaintanalyser-main\complaintanalyser-main
+
+1. Open terminal or PowerShell in the project root.
+
+2. Install dependencies:
+
+pip install -r backend\requirements.txt
+
+3. Run the project:
+
+python app.py
+
+4. Open the website in your browser:
+
+http://127.0.0.1:5000/
+
+5. Demo login details:
+
+Admin:
+Email: admin@smartcity.local
+Password: admin123
+
+Officer:
+Email: water@smartcity.local
+Password: officer123
+
+Other officer emails:
+electricity@smartcity.local
+roads@smartcity.local
+sanitation@smartcity.local
+publichealth@smartcity.local
+
+All officer passwords:
+officer123
+
+6. Citizen access:
+
+Citizens can register directly from the website using the Citizen Registration page.
+
+7. If port 5000 is already busy:
+
+set PORT=5001
+python app.py
+
+Then open:
+
+http://127.0.0.1:5001/
+
+8. API test endpoint:
+
+POST http://127.0.0.1:5000/analyze
+
+Example JSON body:
+
+{
+  "complaint": "Streetlight is not working near the school and the area is unsafe at night."
+}
+
+Expected response includes:
+
+department
+severity
+urgency_score
+
+Folder structure:
+
+app.py
+backend/
+  app.py
+  requirements.txt
+  models/
+  ml/
+frontend/
+  templates/
+
+Database:
+
+The SQLite database is stored at:
+backend\complaints.db
+
+If this file is deleted, the app will recreate it automatically when started.

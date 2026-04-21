@@ -2,15 +2,15 @@
 {% block title %}Citizen Dashboard{% endblock %}
 {% block content %}
 <div class="actions" style="justify-content: space-between; align-items: center; margin-top: 0;">
-  <div>
+  <div class="page-title">
     <h2>Citizen Dashboard</h2>
-    <p>Submit new complaints and track municipal action updates.</p>
+    <p>Register civic complaints and track official municipal action updates.</p>
   </div>
-  <a class="button" href="{{ url_for('new_complaint') }}">New Complaint</a>
+  <a class="button" href="{{ url_for('new_complaint') }}">Register New Complaint</a>
 </div>
 {% include "_stats.html" %}
 <div class="panel">
-  <h3>Your Complaints</h3>
+  <h3>Submitted Complaint Register</h3>
   {% include "_complaints_table.html" %}
 </div>
 {% endblock %}

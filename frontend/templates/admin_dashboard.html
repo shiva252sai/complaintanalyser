@@ -1,12 +1,14 @@
 {% extends "base.html" %}
 {% block title %}Admin Dashboard{% endblock %}
 {% block content %}
-<h2>Admin Dashboard</h2>
-<p>Monitor complaint activity, department load, and system workflow health.</p>
+<div class="page-title">
+  <h2>Administrative Control Room</h2>
+  <p>Monitor complaint activity, department load, and system workflow performance.</p>
+</div>
 {% include "_stats.html" %}
 <div class="grid two">
   <section class="panel">
-    <h3>Department Counts</h3>
+    <h3>Department-Wise Complaint Count</h3>
     <table>
       <thead><tr><th>Department</th><th>Total</th></tr></thead>
       <tbody>
@@ -19,7 +21,7 @@
     </table>
   </section>
   <section class="panel">
-    <h3>Admin Actions</h3>
+    <h3>Administrative Actions</h3>
     <div class="actions">
       <a class="button" href="{{ url_for('admin_complaints') }}">Manage Complaints</a>
       <a class="button secondary" href="{{ url_for('admin_users') }}">Manage Users</a>
@@ -28,7 +30,7 @@
   </section>
 </div>
 <section class="panel">
-  <h3>Recent Complaints</h3>
+  <h3>Recent Complaint Submissions</h3>
   {% set complaints = recent %}
   {% include "_complaints_table.html" %}
 </section>

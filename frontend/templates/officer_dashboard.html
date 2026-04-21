@@ -2,9 +2,9 @@
 {% block title %}Officer Dashboard{% endblock %}
 {% block content %}
 <div class="actions" style="justify-content: space-between; align-items: center; margin-top: 0;">
-  <div>
-    <h2>Officer Dashboard</h2>
-    <p>Department: {{ g.user.department_name }}</p>
+  <div class="page-title">
+    <h2>Officer Desk</h2>
+    <p>Assigned department: {{ g.user.department_name }}</p>
   </div>
   <form class="inline-form" method="get">
     <div>
@@ -21,7 +21,7 @@
 </div>
 {% include "_stats.html" %}
 <div class="panel">
-  <h3>Assigned Department Complaints</h3>
+  <h3>Department Complaint Register</h3>
   {% include "_complaints_table.html" %}
 </div>
 {% endblock %}
