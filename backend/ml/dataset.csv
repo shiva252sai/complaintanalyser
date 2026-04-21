@@ -1,0 +1,928 @@
+
+Complaint_ID,Complaint_Text,Department,Urgency,Resolution_Time
+1,"No electricity in our area since last night. Please fix this immediately.",Electricity,High,1
+2,"The main water pipeline burst near the city park this morning. There is massive water wastage.",Water,High,1
+3,"Garbage hasn't been collected from our street for a week. It's starting to smell bad.",Sanitation,Medium,3
+4,"Potholes on the main road of Sector 5 are very dangerous for commuters.",Roads,Medium,5
+5,"Mosquito menace is severe in our colony. Need immediate fogging and spraying.",Public Health,Medium,2
+6,"Street lights on Elm Avenue are not working, making it unsafe after dark.",Electricity,Medium,2
+7,"Low water pressure in our apartment building, especially during morning hours.",Water,Medium,3
+8,"The drainage system is blocked and dirty water is overflowing onto the road near the market.",Sanitation,High,2
+9,"Need a new speed breaker installed near the school gate; cars drive too fast.",Roads,Low,7
+10,"Stray dogs are increasing in number and becoming aggressive. Please take action.",Public Health,Medium,4
+11,"Frequent power fluctuations are damaging our household appliances. Needs checking.",Electricity,Medium,3
+12,"Dirty drinking water is coming from the taps. It looks yellowish.",Water,High,1
+13,"The public toilet near the bus stand is filthy and unusable.",Sanitation,High,1
+14,"The road construction work started 3 months ago is still incomplete and causing traffic jams.",Roads,Medium,6
+15,"There is an open manhole on 3rd cross street. It's a huge hazard.",Public Health,High,1
+16,"Our meter reading seems incorrectly high this month. I want an investigation.",Electricity,Low,5
+17,"Water supply is erratic, sometimes we get water for only 1 hour a day.",Water,Medium,4
+18,"No dustbins provided in the new residential layout. People are littering.",Sanitation,Low,8
+19,"The pavement stones are broken outside my house making it hard to walk.",Roads,Low,7
+20,"A large amount of stagnant water is accumulating in the vacant plot next door, breeding insects.",Public Health,Medium,3
+21,"There has been a complete power outage for the past 6 hours in Shivaji Colony.",Electricity,High,1
+22,"Illegal tapping into the main water line is happening on Patel Street.",Water,Medium,2
+23,"The garbage truck missed our area again today. When will it come?",Sanitation,Medium,2
+24,"Requesting repair of a large crack running across the main access road.",Roads,Medium,5
+25,"Food safety issue: a vendor selling stale food near the railway station.",Public Health,High,2
+26,"A transformer near the park is sparking dangerously. Needs urgent attention.",Electricity,High,1
+27,"Completely dry taps for the third consecutive day in our society.",Water,High,1
+28,"Street sweepers haven't come to our lane for two weeks now.",Sanitation,Medium,4
+29,"Need installation of traffic signage at the confusing intersection near the mall.",Roads,Low,8
+30,"Rats infestation in the government building complex. Please send pest control.",Public Health,Medium,3
+31,"My electricity bill hasn't arrived this month. How can I pay?",Electricity,Low,4
+32,"A leaky pipe in the street has been wasting water for over a week.",Water,Medium,3
+33,"Overgrown weeds and bushes along the boundary wall are hiding waste.",Sanitation,Low,6
+34,"The temporary road repair done last month is already washed away by the rain.",Roads,Medium,5
+35,"Unauthorised construction work is creating dust pollution and noise late at night.",Public Health,Medium,4
+36,"Need a permanent solution for the frequent low voltage problem in my neighborhood.",Electricity,Medium,4
+37,"Water connection application pending for months despite all documents submitted.",Water,Low,9
+38,"Large pile of construction debris dumped on the sidewalk is blocking pedestrian movement.",Sanitation,Medium,3
+39,"The speed limit signs are faded and not visible in the commercial zone.",Roads,Low,7
+40,"Excessive noise from the industrial area early in the morning is disturbing sleep.",Public Health,Medium,4
+41,"A tree branch fell on the electric wires after the storm. It's very risky.",Electricity,High,1
+42,"The water pump in our locality is frequently breaking down.",Water,Medium,4
+43,"There is open defecation occurring near the school playground. Immediate action needed.",Sanitation,High,2
+44,"The bus stop shelter on MG Road is damaged and falling apart.",Roads,Low,7
+45,"Lack of adequate street lighting in the park attracts anti-social elements.",Public Health,Medium,5
+46,"My new electricity connection request is taking too long to be processed.",Electricity,Low,6
+47,"The borewell water is drying up in our area due to over-extraction.",Water,Medium,5
+48,"The communal garbage bin is always overflowing because it's too small for the area.",Sanitation,Medium,4
+49,"Requesting installation of traffic lights at the major junction of the city.",Roads,Low,10
+50,"A dead animal has been lying on the side of the road for two days. It needs removal.",Public Health,High,1
+51,"The street lights keep flickering all night, making it annoying and wasting energy.",Electricity,Medium,3
+52,"There is illegal sale of water from public taps for commercial use.",Water,Medium,2
+53,"Some people are burning garbage openly causing air pollution.",Sanitation,High,1
+54,"The pedestrian crossing markings have completely worn off near the hospital.",Roads,Medium,3
+55,"Heavy smog/dust is observed every morning due to nearby factory emissions.",Public Health,Medium,5
+56,"A loose electric wire is hanging dangerously low across the path in the park.",Electricity,High,1
+57,"Water supply timings are inconsistent, sometimes very late in the day.",Water,Medium,4
+58,"The communal dumpster is placed too close to residential houses, causing smell issues.",Sanitation,Low,6
+59,"Requesting repair of the sidewalk in front of 45-B, it's uneven and dangerous.",Roads,Low,7
+60,"The local market area is very crowded and lacks proper sanitation facilities.",Public Health,Medium,4
+61,"Power keeps tripping multiple times a day, sometimes lasting for hours.",Electricity,High,2
+62,"The main water valve in our street is leaking badly and flooding the road.",Water,High,1
+63,"People are indiscriminately dumping household waste in the vacant plot next door.",Sanitation,Medium,3
+64,"The speed limit signage is missing on the highway stretch near the town entrance.",Roads,Low,8
+65,"Noise pollution from construction goes on well past the legally allowed time.",Public Health,Medium,4
+66,"My electricity meter has stopped working entirely and needs replacement.",Electricity,Medium,3
+67,"Water meter reading seems wrong; I suspect a fault in the device.",Water,Low,5
+68,"Garbage collection is sporadic; sometimes they come, sometimes they skip our block.",Sanitation,Medium,4
+69,"The cobblestone road in the old town area needs immediate maintenance, very bumpy.",Roads,Medium,6
+70,"A persistent foul smell is coming from the nearby sewage treatment plant.",Public Health,Medium,5
+71,"An electricity pole is tilted precariously and looks like it could fall any moment.",Electricity,High,1
+72,"Water pressure drops significantly in the evenings when everyone uses water.",Water,Medium,3
+73,"Need more public bins in the busy market area to discourage littering.",Sanitation,Low,7
+74,"Road expansion work has been stalled for months, leaving the street half-dug.",Roads,Medium,6
+75,"Pigeons nesting in the school building are creating a health and hygiene issue.",Public Health,Low,6
+76,"I received a final disconnect notice but I already paid the bill. Please check.",Electricity,Medium,2
+77,"The community water tank hasn't been cleaned in over a year.",Water,Low,8
+78,"Used medical waste found dumped in the municipal garbage bin. Very serious.",Sanitation,High,1
+79,"Requesting replacement of a missing barrier at the edge of the flyover.",Roads,Medium,3
+80,"The government health clinic is always overcrowded and understaffed.",Public Health,Medium,5
+81,"There is unauthorized construction near a high-tension power line.",Electricity,High,2
+82,"Water logging happens severely during even light rain due to poor drainage.",Water,Medium,3
+83,"The waste recycling collection service hasn't shown up for the past two weeks.",Sanitation,Medium,4
+84,"A big tree has fallen and is blocking part of the colony road.",Roads,High,1
+85,"Too much dust generated by vehicles on the unpaved stretch near the university.",Public Health,Medium,4
+86,"My business has suffered huge losses due to unscheduled power cuts.",Electricity,Medium,4
+87,"The underground water storage tank is leaking badly into the neighbor's basement.",Water,High,2
+88,"No proper facility for segregation of dry and wet waste in our area.",Sanitation,Low,6
+89,"The traffic signal at the crossing of 1st and 2nd street is malfunctioning.",Roads,High,1
+90,"There is an outbreak of dengue fever cases in our locality. Need preventative measures.",Public Health,High,2
+91,"The new street light installed last week is already non-functional.",Electricity,Medium,3
+92,"We are charged for water but it's often not suitable for drinking.",Water,Medium,4
+93,"Rubble and debris from demolition work have been left on the main road for days.",Sanitation,High,2
+94,"The flyover has developed noticeable cracks and looks structurally weak.",Roads,High,1
+95,"Unauthorized use of public space for parking private vehicles is causing huge inconvenience.",Public Health,Low,7
+96,"I suspect my neighbor is stealing electricity by bypassing the meter.",Electricity,High,2
+97,"The water department hasn't processed my request to disconnect my old meter.",Water,Low,6
+98,"The communal waste collection point is unhygienic and attracting pests.",Sanitation,Medium,3
+99,"Speed bumps on our road are not marked and are causing accidents at night.",Roads,Medium,2
+100,"Illegal dumping of chemical waste into the river from a nearby factory.",Public Health,High,1
+101,"The electric pole in our backyard is leaning badly and could fall.",Electricity,High,1
+102,"Taps have been dry for 24 hours now. We have no water for basic needs.",Water,High,1
+103,"The stench from the uncleaned community drain is unbearable, especially in the heat.",Sanitation,High,1
+104,"A portion of the road near the bridge has completely caved in.",Roads,High,1
+105,"We need better lighting and security in the public parks, as it's unsafe after 8 PM.",Public Health,Medium,5
+106,"My electricity bill shows very high consumption, but I was out of town all month.",Electricity,Medium,3
+107,"The water pipe near my house is severely corroded and needs replacement soon.",Water,Medium,4
+108,"The municipal garbage bins are often set on fire by miscreants.",Sanitation,Medium,3
+109,"The newly laid footpath is already cracked and uneven.",Roads,Low,7
+110,"Too much dust from the ongoing construction site is causing respiratory issues.",Public Health,Medium,4
+111,"I keep getting estimated bills instead of actual meter readings.",Electricity,Low,5
+112,"The water meter is located in an inaccessible place, making it difficult to read.",Water,Low,6
+113,"Lack of proper waste management plan for the large weekly market.",Sanitation,Low,8
+114,"The road name signs are missing or broken in several parts of the city.",Roads,Low,7
+115,"Illegal street hawkers are blocking the pavement and creating a nuisance.",Public Health,Medium,3
+116,"The power cable running through our garden is frayed and exposed.",Electricity,High,1
+117,"Water is leaking from the overhead tank into the street below.",Water,Medium,2
+118,"Dead animals are often seen dumped near the railway track crossing.",Sanitation,High,1
+119,"The road divider is badly damaged and needs immediate repair.",Roads,Medium,4
+120,"We have a large number of stray cattle roaming the main roads, causing traffic issues and filth.",Public Health,Medium,3
+121,"Frequent voltage dips are affecting the performance of AC units.",Electricity,Medium,4
+122,"There is unauthorized use of a fire hydrant for washing private cars.",Water,Medium,3
+123,"The local park is littered with food wrappers and plastic bags after the weekend.",Sanitation,Medium,3
+124,"The road outside my house is prone to flooding during the monsoon.",Roads,Medium,5
+125,"Need better pest control measures in the market area, especially for rodents.",Public Health,Medium,4
+126,"The electric fuse box outside my apartment is exposed to the rain.",Electricity,High,1
+127,"The water supply is often interrupted without any prior notice.",Water,Medium,4
+128,"The street is full of dog waste and is a health hazard.",Sanitation,High,2
+129,"The zebra crossing near the school is completely invisible.",Roads,Medium,3
+130,"A large swarm of bees has made a hive near the children's playground.",Public Health,High,1
+131,"I need to shift my electricity meter, but the application is stuck.",Electricity,Low,6
+132,"The main water supply pipe is making loud banging noises when water is released.",Water,Medium,3
+133,"The public waste bins are not being emptied on time, leading to overflow.",Sanitation,Medium,4
+134,"The road surface is disintegrating into gravel in several places.",Roads,Medium,5
+135,"Unregulated food stalls operating in unhygienic conditions near the hospital.",Public Health,High,2
+136,"Continuous low voltage has burned out two of my expensive appliances.",Electricity,High,2
+137,"The water quality test report shows high contamination levels in our tap water.",Water,High,1
+138,"The sanitation workers are leaving behind a lot of mess after emptying the bins.",Sanitation,Medium,3
+139,"The speed breaker outside my house is too high and damages car undercarriages.",Roads,Medium,4
+140,"Excessive noise from nearby loud music late at night is disturbing my sleep.",Public Health,Medium,3
+141,"A major power failure has affected the entire industrial area since morning.",Electricity,High,1
+142,"The water supply has been cut off without any explanation in our entire colony.",Water,High,1
+143,"The municipal corporation has stopped door-to-door garbage collection in my sector.",Sanitation,Medium,4
+144,"The traffic police booth is occupying too much road space, causing bottlenecks.",Roads,Low,7
+145,"There is a lot of illegal smoking in the public park, near children.",Public Health,Low,6
+146,"The junction box near my building is overheating and smells like burning plastic.",Electricity,High,1
+147,"We are receiving very muddy and dirty water after the pipeline repair.",Water,Medium,2
+148,"The street cleaning machine is broken and hasn't been used for weeks.",Sanitation,Medium,5
+149,"Requesting installation of street lighting on the poorly lit bypass road.",Roads,Low,9
+150,"A large colony of bats has taken up residence in the abandoned building, causing fear and mess.",Public Health,Medium,4
+151,"Power has been out for over 12 hours now! How long will this last?",Electricity,High,1
+152,"The water tank in our locality has developed a serious leak.",Water,High,2
+153,"The drain covers are missing on several streets, a major safety risk.",Sanitation,High,1
+154,"There's a massive, vehicle-breaking pothole right in the middle of Main Street.",Roads,High,1
+155,"There is a huge accumulation of discarded tires, which is a breeding ground for mosquitoes.",Public Health,Medium,3
+156,"A street light has been left on 24/7 for the last month, wasting energy.",Electricity,Low,5
+157,"The local authority hasn't responded to my request for a new water connection for 4 weeks.",Water,Low,7
+158,"Garbage is being illegally dumped at the entry point of our residential colony.",Sanitation,Medium,3
+159,"Requesting repair of the broken kerb stones along the sidewalk.",Roads,Low,6
+160,"Noise from the nearby construction site starts at 6 AM every day. It's too early.",Public Health,Medium,4
+161,"My electric meter reading shows I used way less power than the bill says.",Electricity,Low,4
+162,"The old water pipes are rusty and polluting the water supply.",Water,Medium,5
+163,"The public waste bins are too far apart, leading to littering in between.",Sanitation,Low,8
+164,"A massive crack has appeared on the service road parallel to the highway.",Roads,Medium,4
+165,"We need regular sweeping and cleaning of the main market area, it's very dusty and dirty.",Public Health,Medium,3
+166,"Power cuts are happening daily during peak afternoon hours.",Electricity,Medium,3
+167,"Water flow is extremely slow from the tap in my kitchen.",Water,Medium,3
+168,"The garbage disposal truck keeps making extremely loud noises at 5 AM every morning.",Sanitation,Medium,3
+169,"The street sign for 4th Avenue is completely missing.",Roads,Low,6
+170,"A persistent smell of burning plastic is coming from the industrial zone.",Public Health,High,2
+171,"My neighbour is running an illegal hook-up to the electricity supply.",Electricity,High,2
+172,"Water quality is poor and has a metallic taste to it.",Water,High,1
+173,"The sanitation department missed collecting waste from our street for the fourth time this month.",Sanitation,Medium,4
+174,"Requesting installation of rumble strips to slow down traffic on this residential street.",Roads,Medium,5
+175,"There is a huge accumulation of fallen leaves and debris in the park, creating a fire hazard.",Public Health,Low,6
+176,"The street light outside house 20-C is always blinking, causing distraction.",Electricity,Medium,2
+177,"The main water valve for the society is leaking and causing significant loss of water.",Water,High,1
+178,"The public refuse bins are overflowing and animals are scattering the trash.",Sanitation,High,1
+179,"The concrete road is severely damaged near the community center.",Roads,Medium,5
+180,"There is a lot of illegal parking which blocks emergency vehicle access.",Public Health,Medium,3
+181,"My complaint about the faulty meter from two months ago has not been resolved.",Electricity,Low,7
+182,"The water department has overcharged me for this month's water usage.",Water,Low,5
+183,"The recycling bins haven't been collected in over a month.",Sanitation,Low,8
+184,"The footpath on this street is completely blocked by parked vehicles.",Roads,Medium,3
+185,"Unlicensed food vendors are selling near the school gates, causing concern about hygiene.",Public Health,Medium,4
+186,"The main circuit breaker keeps tripping every time I turn on the AC.",Electricity,High,1
+187,"The water supply is only available for a short period in the middle of the night.",Water,Medium,4
+188,"Need more frequent cleaning of the sewer lines in our old town area.",Sanitation,Medium,5
+189,"The markings for the bicycle lane have completely faded away.",Roads,Low,7
+190,"Stray dogs are tearing up the garbage bags left out by residents.",Public Health,Medium,2
+191,"A power line is touching a tree branch and sparks when it's windy.",Electricity,High,1
+192,"The water pressure is almost non-existent on the third floor of my building.",Water,Medium,3
+193,"The open drain behind my house is full of solid waste and completely blocked.",Sanitation,High,2
+194,"Requesting a barrier to prevent vehicles from driving on the pedestrian path.",Roads,Low,6
+195,"Illegal dumping of construction waste in the vacant plot has attracted rodents.",Public Health,Medium,4
+196,"The streetlight outside 15-A is broken and has been dark for four nights.",Electricity,Medium,2
+197,"We are getting less water than promised in the daily supply schedule.",Water,Medium,4
+198,"The communal waste collection truck damaged the boundary wall of our society.",Sanitation,Medium,3
+199,"The road near the temple is severely damaged due to heavy vehicles.",Roads,Medium,5
+200,"The nearby park is unmaintained and is covered in tall grass and weeds.",Public Health,Low,8
+201,"The electric meter box door is broken and the meter is exposed to rain.",Electricity,High,1
+202,"Dirty water is backing up from the drain and flooding the street corner.",Water,High,1
+203,"The sanitation crew left a huge mess and debris after cleaning the main drain.",Sanitation,Medium,3
+204,"There's a huge speed bump not marked at all, almost caused an accident yesterday.",Roads,High,1
+205,"The public washroom facility near the lake is permanently locked and unusable.",Public Health,Medium,4
+206,"We have been experiencing very low voltage since the new transformer was installed.",Electricity,Medium,4
+207,"The water supply has stopped completely in my part of the colony since morning.",Water,High,1
+208,"The garbage collectors are not picking up large items like old furniture.",Sanitation,Medium,5
+209,"The road surface is breaking up into loose stones making it very dusty.",Roads,Medium,4
+210,"A strong, foul odor is coming from the open sewer near the playground.",Public Health,High,2
+211,"My electricity bill has a huge penalty for late payment, but I paid on time.",Electricity,Low,5
+212,"The water main burst near the traffic circle, flooding the entire area.",Water,High,1
+213,"The municipal dustbins are overflowing badly, and the wind is scattering the trash.",Sanitation,High,1
+214,"The road markings for school zone are barely visible, making it dangerous.",Roads,Medium,3
+215,"There is excessive noise from the nearby factory's ventilation system at night.",Public Health,Medium,4
+216,"The power cable to my house is sagging very low across the driveway.",Electricity,Medium,2
+217,"We need more storage capacity for water in the local community tank.",Water,Low,7
+218,"The waste processing plant is emitting a terrible smell over the nearby residential area.",Sanitation,Medium,5
+219,"The drainage covers are missing on several streets, a major safety risk.",Roads,High,1
+220,"A large group of monkeys is causing nuisance and damaging property in the locality.",Public Health,Medium,3
+221,"The electric pole needs shifting as it's directly in front of my new gate.",Electricity,Low,8
+222,"The tap water is cloudy and has small suspended particles.",Water,Medium,3
+223,"The footpath is being used for dumping household waste every evening.",Sanitation,Medium,4
+224,"The road shoulder has completely collapsed into the ditch in one section.",Roads,High,2
+225,"There is a huge gathering of street vendors blocking the main pedestrian flow.",Public Health,Medium,4
+226,"I am not getting the electricity subsidy I am entitled to.",Electricity,Low,6
+227,"The water quality is very hard and is damaging my plumbing fixtures.",Water,Medium,5
+228,"The garbage vehicle is consistently late, sometimes arriving only after 10 AM.",Sanitation,Medium,3
+229,"The road lights are poorly positioned and don't illuminate the street properly.",Roads,Low,7
+230,"Lack of cleanliness and maintenance in the public library premises.",Public Health,Low,6
+231,"Power has been completely off for 3 hours with no prior warning or communication.",Electricity,High,1
+232,"The water main is broken and a large pit is forming on the road.",Water,High,1
+233,"The sanitation staff are not cleaning the back alleys, only the main roads.",Sanitation,Medium,4
+234,"The newly built road surface is already cracking and showing signs of poor quality.",Roads,Medium,6
+235,"The local park is constantly being used as a drinking spot late at night, leaving behind bottles and trash.",Public Health,Medium,3
+236,"The fuse keeps blowing whenever I use the geyser, needs a technical check.",Electricity,Medium,2
+237,"Water is being pumped out of the main line for commercial tankers illegally.",Water,High,2
+238,"The large communal dustbin has become a permanent breeding ground for flies and mosquitoes.",Sanitation,High,1
+239,"The speed limit sign has been vandalized and is now unreadable.",Roads,Low,6
+240,"My neighbor is burning leaves and garden waste in their backyard, causing smoke pollution.",Public Health,Medium,3
+241,"I applied for a temporary electricity connection but no action has been taken yet.",Electricity,Low,5
+242,"The water supply is often brown and sludgy after heavy rain.",Water,Medium,2
+243,"The local dump site is overflowing and the wind is carrying waste into the residential area.",Sanitation,High,1
+244,"The traffic signal timings are completely off, causing long unnecessary waits.",Roads,Medium,3
+245,"Need immediate fogging in the community park due to a large number of mosquitoes.",Public Health,High,1
+246,"The street light outside the corner shop is continuously flickering badly.",Electricity,Medium,2
+247,"The water storage tank at the top of my building is leaking onto the roof.",Water,Medium,3
+248,"The sanitation workers refuse to collect waste if it's not strictly separated.",Sanitation,Low,7
+249,"A temporary diversion road created for construction is now in a very bad condition.",Roads,Medium,5
+250,"The municipal marketplace is full of rotting vegetables and needs immediate cleaning.",Public Health,High,1
+251,"There is a lot of loose wiring hanging from the street light pole.",Electricity,High,1
+252,"The water main pipe is exposed on the road and could be damaged by vehicles.",Water,High,1
+253,"The community recycling point is constantly misused for dumping regular waste.",Sanitation,Medium,3
+254,"The road surface is very slippery when wet due to poor quality material.",Roads,Medium,4
+255,"The number of stray dogs on my street is getting out of hand. Pls do somethin.",Public Health,Medium,4
+256,"I got a ridiculously high electric bill this month, I think the reading is wrong.",Electricity,Low,5
+257,"The local authority hasn't provided drinking water access points in the park.",Water,Low,9
+258,"Garbage collection is very irregular, sometimes missing days.",Sanitation,Medium,4
+259,"The road intersection near the school needs a 'Slow Down' sign immediately.",Roads,Medium,3
+260,"The community well water has become completely murky and unusable.",Public Health,High,1
+261,"Need to get the electric meter checked, it seems to be running too fast.",Electricity,Low,4
+262,"A new water connection has been approved but not installed after 3 weeks.",Water,Low,7
+263,"The street dustbins are constantly broken and need replacement.",Sanitation,Medium,5
+264,"The temporary fencing around the construction site has fallen onto the road.",Roads,High,2
+265,"A large number of rats have infested the sewage lines near my house.",Public Health,Medium,3
+266,"Power has been fluctuating rapidly all evening, causing lights to flicker.",Electricity,High,1
+267,"Water is leaking from the underground pipe, causing a muddy patch on the road.",Water,Medium,3
+268,"The sanitation workers are not cleaning the area *behind* the apartment block.",Sanitation,Medium,4
+269,"The pavement stones outside my house are loose and can trip someone.",Roads,Low,6
+270,"Excessive noise from a nearby party venue every Friday and Saturday night.",Public Health,Medium,4
+271,"My neighbor is running a small factory that uses way too much power illegally.",Electricity,High,2
+272,"The water quality is so poor that it leaves white residue after boiling.",Water,Medium,5
+273,"The garbage is being dumped on the main road after the truck has passed.",Sanitation,Medium,3
+274,"The road sign is misleading and directs traffic the wrong way down a one-way street.",Roads,High,1
+275,"Need proper medical waste disposal facility near the nursing homes.",Public Health,Medium,5
+276,"The street light outside house 20-C is on all day long.",Electricity,Low,5
+277,"Water has been cut off for emergency repairs without any prior notice. Please restore.",Water,High,1
+278,"The open garbage area is attracting a lot of crows and other pests.",Sanitation,Medium,3
+279,"The traffic lights are out of sync at this busy intersection.",Roads,Medium,2
+280,"There is an open plot of land full of overgrown weeds and snakes.",Public Health,High,2
+281,"My electricity connection keeps getting disconnected for no reason.",Electricity,Medium,3
+282,"The water supply is often very weak in the mornings, making showers difficult.",Water,Medium,4
+283,"The waste collection truck always spills some waste while loading.",Sanitation,Medium,3
+284,"The main road has developed large, uneven patches near the bridge.",Roads,Medium,5
+285,"Noise and dust from the nearby stone crushing unit is unbearable.",Public Health,Medium,4
+286,"A broken insulator on the electric pole is causing a continuous humming noise.",Electricity,Medium,2
+287,"The community water tap is running continuously, wasting huge amounts of water.",Water,High,1
+288,"There is no separate collection for hazardous household waste like batteries.",Sanitation,Low,8
+289,"The temporary road repair is causing a major bump in the middle of the road.",Roads,Medium,4
+290,"The local public health center is constantly running out of basic medicines.",Public Health,Medium,5
+291,"Power failure has happened three times today, disrupting my work from home.",Electricity,High,1
+292,"The water pressure in the pipes is so high it is causing leaks in my house.",Water,Medium,3
+293,"The street sweeper only cleans the center of the road, leaving the sides dirty.",Sanitation,Medium,4
+294,"The road near the temple is too narrow and needs widening urgently.",Roads,Low,10
+295,"Illegal parking on the main road is severely blocking traffic flow.",Public Health,Medium,3
+296,"The electric wiring running up the side of my building looks old and unsafe.",Electricity,Medium,4
+297,"We need an official schedule for water supply timings, it's very confusing now.",Water,Low,6
+298,"The bins outside the mall are always overflowing and smell awful.",Sanitation,High,1
+299,"The road signs for ""No Parking"" are not respected or enforced.",Roads,Medium,3
+300,"A number of residents are openly burning garbage in the evening. It's too smoky.",Public Health,High,2
+301,"Street lights on the entire 4th main road are not working after the rain.",Electricity,High,1
+302,"The community water meter reading is drastically different from my internal meter.",Water,Medium,3
+303,"The sanitation worker skips my house regularly, I pay my taxes.",Sanitation,Medium,4
+304,"The zebra crossing paint is too slippery when wet, causing pedestrians to fall.",Roads,High,1
+305,"The local park is neglected, and the children's play equipment is broken.",Public Health,Low,7
+306,"My electricity meter is showing an error message. Please check it immediately.",Electricity,High,1
+307,"The water supply is contaminated with sewage, making it dangerous for use.",Water,High,1
+308,"The alley behind the commercial street is full of illegally dumped waste.",Sanitation,High,2
+309,"A huge sinkhole has developed on the road near the market.",Roads,High,1
+310,"The public health clinic has very long waiting times, sometimes over 3 hours.",Public Health,Medium,5
+311,"The power company is cutting power without notice even during daytime.",Electricity,Medium,4
+312,"The new water pipe installation has left a lot of mud and debris on the street.",Water,Medium,3
+313,"The waste collection service charges are too high for the poor service provided.",Sanitation,Low,6
+314,"The road near the school is very uneven and causes vehicles to lose control.",Roads,Medium,4
+315,"There is a persistent issue with illegal dumping of industrial waste nearby.",Public Health,High,2
+316,"The electric pole outside my house is covered in unauthorized advertising banners.",Electricity,Low,5
+317,"The water quality is acceptable but the pressure is consistently too low.",Water,Medium,4
+318,"The local authority hasn't provided separate bins for recyclable waste.",Sanitation,Low,7
+319,"A very old and large tree has fallen across the main road, blocking traffic.",Roads,High,1
+320,"The local pond is full of garbage and needs immediate cleaning and maintenance.",Public Health,Medium,5
+321,"Frequent load shedding is happening outside of the announced schedule.",Electricity,Medium,3
+322,"The tap water is extremely cloudy after the water pump runs.",Water,Medium,3
+323,"The sanitation crew is dumping collected waste temporarily near a school.",Sanitation,High,1
+324,"The road leading to the industrial area is full of massive potholes.",Roads,High,2
+325,"The local dispensary is often closed during the posted hours.",Public Health,Medium,4
+326,"I need to upgrade my electricity connection from single phase to three phase.",Electricity,Low,8
+327,"The water meter installation seems faulty and shows inconsistent readings.",Water,Low,6
+328,"The communal dumpster is always overflowing and is a huge eyesore.",Sanitation,Medium,3
+329,"The road markings for the bus lane are completely faded out.",Roads,Low,7
+330,"There is an ongoing problem with illegal hawkers blocking the footpath in the market.",Public Health,Medium,4
+331,"My electric bill hasn't arrived for three months now.",Electricity,Low,5
+332,"The water supply is only coming with high pressure for 15 minutes a day.",Water,Medium,4
+333,"The sanitation department's large vehicles are damaging the newly paved street.",Sanitation,Medium,3
+334,"Requesting a new footpath on the busy stretch near the main highway.",Roads,Low,9
+335,"The public park fountain is full of stagnant, green water and debris.",Public Health,Medium,4
+336,"A loose electric wire is dangling from the pole near the children's park.",Electricity,High,1
+337,"The entire street has been without water since morning due to a pipe burst.",Water,High,1
+338,"The large waste container is too heavy and difficult for the sanitation workers to move.",Sanitation,Low,7
+339,"The speed limit for the residential street is set too high.",Roads,Low,6
+340,"There is a dangerous amount of accumulated rainwater in the abandoned construction site.",Public Health,High,2
+341,"I suspect there is a fault in the main power line serving my building.",Electricity,Medium,2
+342,"The water department hasn't restored the supply after the scheduled maintenance.",Water,Medium,2
+343,"The local garbage sorting center is operating without the necessary environmental permits.",Sanitation,Medium,5
+344,"The bus stop on this route needs a proper shelter and seating.",Roads,Low,8
+345,"The noise level from the local factory is exceeding all legal limits.",Public Health,Medium,4
+346,"My neighbor is tampering with the shared electric meter to lower their bill.",Electricity,High,2
+347,"The water supply in our area has been completely unreliable for the last month.",Water,Medium,4
+348,"The bins are not being cleaned properly, leading to pest infestation inside them.",Sanitation,Medium,3
+349,"The temporary road closure signs are still up, even though work is completed.",Roads,Low,5
+350,"The municipal swimming pool water looks very dirty and unhygienic.",Public Health,High,2
+351,"Frequent, short power cuts are corrupting my computer files.",Electricity,Medium,3
+352,"The main water valve outside my house is inaccessible due to overgrowth.",Water,Low,6
+353,"The communal trash area has become a haven for stray animals.",Sanitation,Medium,4
+354,"The road is too narrow and needs traffic calming measures installed.",Roads,Medium,5
+355,"The number of street dogs is increasing rapidly in the colony, making it unsafe to walk alone.",Public Health,Medium,3
+356,"The electric company hasn't fixed the street light that was reported three weeks ago.",Electricity,Low,7
+357,"We are constantly getting air pockets in the water line, causing loud banging noises.",Water,Medium,3
+358,"The sanitation workers are rude and uncooperative when approached.",Sanitation,Low,5
+359,"The pavement is cracked and overgrown with weeds, a tripping hazard.",Roads,Low,7
+360,"A huge mosquito breeding problem in the ditch near the children's park.",Public Health,High,1
+361,"There's a constant, annoying humming noise coming from the nearby transformer.",Electricity,Medium,4
+362,"Water is frequently shut off without notice, disrupting daily life.",Water,Medium,3
+363,"The local park bins are too small and overflow by midday every day.",Sanitation,Low,6
+364,"The temporary road surface laid for the cable work is uneven and dangerous.",Roads,Medium,4
+365,"Lack of ventilation in the public library is making it stuffy and uncomfortable.",Public Health,Low,8
+366,"Power keeps going out randomly, not related to bad weather.",Electricity,High,2
+367,"The tap water is extremely discoloured and looks unsafe to drink.",Water,High,1
+368,"The garbage truck damaged a parked car while collecting trash.",Sanitation,Medium,3
+369,"A huge, deep crack runs across the entire width of the main colony road.",Roads,High,1
+370,"Uncontrolled dust from the unpaved shoulder of the road is affecting health.",Public Health,Medium,4
+371,"My power meter reading is clearly too high for my usage. Pls check it fast.",Electricity,Low,4
+372,"The water pipe near my house has a small but persistent leak, wasting water.",Water,Medium,3
+373,"The area around the public bins is always wet and slippery from dumped liquids.",Sanitation,Medium,3
+374,"The road sign for the hospital is covered by overgrown tree branches.",Roads,Low,5
+375,"The community hall restrooms are perpetually dirty and unmaintained.",Public Health,Medium,4
+376,"An unauthorized electric connection is running across the vacant plot.",Electricity,High,1
+377,"Water connection application process is extremely slow and frustrating.",Water,Low,8
+378,"The waste collection staff are not separating wet and dry waste properly.",Sanitation,Medium,4
+379,"The speed breaker needs proper painting and reflective strips for visibility.",Roads,Medium,2
+380,"A very high level of noise from the nearby school sports ground is disturbing the neighborhood.",Public Health,Medium,3
+381,"The electric wiring running to my house is old and cloth-covered, a fire hazard.",Electricity,High,1
+382,"We get water only for one hour in the evening, which is not enough.",Water,Medium,4
+383,"The sanitation department is not clearing the drains before the monsoon season.",Sanitation,Medium,5
+384,"The footpath is completely blocked by street vendors near the railway station.",Roads,Medium,3
+385,"The local park is overgrown and full of litter, not safe for children anymore.",Public Health,Low,7
+386,"My electricity bill keeps increasing inexplicably every month.",Electricity,Low,5
+387,"The local authority hasn't responded to the water meter reading dispute I filed.",Water,Low,6
+388,"The communal dumpster is constantly overflowing because it's only emptied once a week.",Sanitation,Medium,4
+389,"A huge section of the road has completely washed away due to poor drainage.",Roads,High,1
+390,"The air quality in our area is consistently poor due to local pollution sources.",Public Health,Medium,5
+391,"There's a strong smell of burnt rubber coming from the substation.",Electricity,High,1
+392,"The new water pipe installation has left a huge pile of excavated soil on the road.",Water,Medium,3
+393,"The sanitation workers are leaving behind large plastic bags of garbage after collection.",Sanitation,Medium,3
+394,"The road near the temple is too dark at night, no street lights are working.",Roads,Medium,2
+395,"Need better crowd control and cleanliness at the local weekly market.",Public Health,Medium,4
+396,"My electric meter is completely submerged in rainwater and could cause a short circuit.",Electricity,High,1
+397,"The water supply is often interrupted for long periods without any warning.",Water,Medium,4
+398,"The local authority hasn't provided a proper waste collection point for the apartment complex.",Sanitation,Low,8
+399,"The footpath is uneven and full of broken tiles, making it hard for the elderly to walk.",Roads,Low,7
+400,"A number of residents are feeding stray animals, which is increasing their population.",Public Health,Medium,3
+401,"The electric pole near my house is being used for illegal cable TV connections.",Electricity,Low,6
+402,"We are receiving very low water pressure in our area, especially on the upper floors.",Water,Medium,4
+403,"The waste collection truck always comes too early, before I'm ready to take out the bins.",Sanitation,Low,6
+404,"The road surface is disintegrating into small stones and gravel.",Roads,Medium,5
+405,"There's a lot of open urination happening near the bus stop, very unhygienic.",Public Health,High,2
+406,"The power cable is lying on the ground in the vacant plot next to my house.",Electricity,High,1
+407,"Water is leaking from the shared community tap for hours every day.",Water,High,1
+408,"The sanitation workers are not coming to collect the garbage on weekends.",Sanitation,Medium,4
+409,"The road near the construction site is covered in mud and debris.",Roads,Medium,3
+410,"Unlicensed street food vendors are operating without proper hygiene permits.",Public Health,High,2
+411,"The electric meter reading is completely wrong, showing double my usual consumption.",Electricity,Low,5
+412,"The water main pipe is making a loud whistling sound when the water flows.",Water,Medium,3
+413,"The local recycling center is often closed during its posted operating hours.",Sanitation,Low,7
+414,"The road markings for the school crossing are completely faded.",Roads,Medium,3
+415,"Too many stray dogs chasing people and bikes on the street. It's unsafe.",Public Health,Medium,3
+416,"The junction box near my building has sparks coming out of it during rain.",Electricity,High,1
+417,"The water supply is often yellowish and smells like chlorine.",Water,Medium,2
+418,"The public refuse bins are permanently chained and inaccessible to residents.",Sanitation,Low,8
+419,"A newly planted tree is leaning over the road and could fall anytime.",Roads,High,2
+420,"Need better control over the spread of weeds and invasive plants in the park.",Public Health,Low,6
+421,"The power company has damaged my wall while repairing the cable.",Electricity,Medium,3
+422,"The community water tap is broken and gushing water onto the street.",Water,High,1
+423,"The alley behind the shops is full of refuse and is attracting rodents.",Sanitation,High,1
+424,"The road is very uneven and causes vehicles to bounce dangerously.",Roads,Medium,4
+425,"There is a persistent problem with mosquitoes breeding in stagnant water on private property.",Public Health,Medium,3
+426,"The electric line is too close to my terrace and feels unsafe.",Electricity,Medium,2
+427,"The water supply schedule is not followed at all, completely random timings.",Water,Medium,4
+428,"The garbage truck makes an extremely loud and disruptive noise every morning at 6 AM.",Sanitation,Medium,3
+429,"The road sign for the city center is badly faded and hard to read.",Roads,Low,5
+430,"The local authority hasn't addressed the open sewage issue in our area.",Public Health,High,2
+431,"My electric meter is constantly showing a 'tamper' error.",Electricity,Medium,2
+432,"We are receiving very muddy and contaminated water after the pipeline work.",Water,High,1
+433,"The sanitation workers are not cleaning up the spillage around the dustbins.",Sanitation,Medium,3
+434,"A massive, vehicle-breaking pothole has appeared near the junction.",Roads,High,1
+435,"The public health clinic is unhygienic and needs a thorough cleaning.",Public Health,Medium,4
+436,"The electric connection to my house is constantly fluctuating between high and low voltage.",Electricity,Medium,4
+437,"The main water valve for the street is broken and constantly leaking.",Water,High,1
+438,"The large communal bins are constantly overflowing onto the street.",Sanitation,High,1
+439,"Requesting repair of the damaged footpath tiles in front of the local school.",Roads,Medium,3
+440,"The lack of proper public restrooms is leading to public urination in the area.",Public Health,Medium,5
+441,"Power keeps tripping in my entire house whenever I use the oven.",Electricity,Medium,2
+442,"The water supply is inconsistent, sometimes strong, sometimes just a trickle.",Water,Medium,4
+443,"The sanitation department is not providing enough bins for the number of residents.",Sanitation,Low,8
+444,"The bus stop signage is incorrect for the routes that actually stop there.",Roads,Low,6
+445,"The noise from the nearby market starts too early, before 6 AM.",Public Health,Medium,3
+446,"A street light pole is completely rusted and could fall anytime.",Electricity,High,1
+447,"Water is leaking from the main supply pipe into the foundation of my house.",Water,High,2
+448,"The communal garbage area is covered in liquid waste and smells terrible.",Sanitation,High,1
+449,"The road near the flyover has developed major cracks and is sinking.",Roads,High,1
+450,"The local park is constantly littered with used syringes and drug paraphernalia. This is serious.",Public Health,High,1
+451,"I've been without electricity since the storm last night. Need immediate connection.",Electricity,High,1
+452,"The main water supply has stopped without any official announcement.",Water,High,1
+453,"The garbage collectors are demanding extra money to pick up the waste.",Sanitation,Medium,4
+454,"The newly laid road surface is already damaged due to heavy vehicles.",Roads,Medium,5
+455,"The number of rodents in the area has drastically increased due to open drains.",Public Health,Medium,3
+456,"My electricity bill is still showing an outstanding amount even after full payment.",Electricity,Low,5
+457,"The community water filter is broken and hasn't been repaired for a month.",Water,Medium,4
+458,"The communal waste collection point is too close to a children's play area.",Sanitation,Medium,3
+459,"Requesting the removal of an abandoned vehicle that has been on the road for months.",Roads,Low,8
+460,"The local public health center is constantly running out of vaccines.",Public Health,Medium,5
+461,"The electric pole near my house is being used illegally for drying clothes.",Electricity,Low,6
+462,"Water is being supplied at erratic times, often very late or very early.",Water,Medium,4
+463,"The local authority hasn't provided separate bins for organic waste.",Sanitation,Low,7
+464,"The speed breaker outside the market is too small and ineffective.",Roads,Medium,3
+465,"Too much dust generated by the unpaved shoulder of the main road.",Public Health,Medium,4
+466,"The main circuit breaker keeps tripping at random times, even with low load.",Electricity,High,2
+467,"The water supply has been completely cut off for 24 hours now.",Water,High,1
+468,"The sanitation workers are leaving behind large puddles of dirty water after cleaning.",Sanitation,Medium,3
+469,"The road near the bridge is extremely bumpy and uncomfortable to drive on.",Roads,Medium,5
+470,"The public restrooms near the tourist area are filthy and have no running water.",Public Health,High,2
+471,"The electric meter box is completely unlocked and accessible to anyone.",Electricity,Medium,3
+472,"The tap water has a strong chemical smell, worried about drinking it.",Water,High,1
+473,"The municipal corporation has not cleared the debris from the recent demolition.",Sanitation,Medium,5
+474,"The road surface near the school is very slippery when it rains.",Roads,Medium,3
+475,"The stray dog population is aggressive and intimidating, especially at night.",Public Health,Medium,4
+476,"The street lights on this entire block are not working for the last few days.",Electricity,Medium,2
+477,"The local authority hasn't responded to my request for a water meter check.",Water,Low,6
+478,"The communal waste bins are not being maintained and are falling apart.",Sanitation,Medium,5
+479,"The road markings for the pedestrian crossing have been wrongly drawn.",Roads,Medium,3
+480,"The noise from the nearby factory is continuous and affects the health of residents.",Public Health,Medium,4
+481,"My electric bill shows a huge outstanding amount from a previous, resolved issue.",Electricity,Low,5
+482,"The water main pipe is exposed and damaged by constant traffic flow.",Water,High,1
+483,"The sanitation truck keeps damaging the trees and poles while turning.",Sanitation,Medium,3
+484,"A large section of the pavement is completely missing near the park.",Roads,Low,7
+485,"The local park is full of broken bottles and is unsafe for children.",Public Health,High,2
+486,"The power supply is extremely erratic, going on and off every few minutes.",Electricity,High,1
+487,"The water supply is often cut off during the night without any warning.",Water,Medium,3
+488,"The waste collection workers are scattering the garbage while collecting it.",Sanitation,Medium,4
+489,"The road near the hospital is full of large, uneven patches.",Roads,Medium,5
+490,"The air pollution from the nearby traffic is making it difficult to breathe.",Public Health,Medium,4
+491,"The electric pole near my building is tilted and looks dangerous.",Electricity,High,1
+492,"The tap water is brown and completely unusable for bathing or cooking.",Water,High,1
+493,"The open drain behind my house is completely blocked with debris and waste.",Sanitation,High,2
+494,"The road divider has been badly damaged and is now a safety hazard.",Roads,High,1
+495,"The local park lacks proper seating and shade for the elderly.",Public Health,Low,8
+496,"My electric meter is constantly emitting a loud clicking sound.",Electricity,Medium,3
+497,"The water pressure is so low that the water doesn't reach the first floor.",Water,Medium,4
+498,"The sanitation department has stopped the door-to-door collection without notice.",Sanitation,Medium,5
+499,"The road near the temple is too narrow and needs urgent widening.",Roads,Low,10
+500,"The number of mosquitoes has drastically increased due to poor drainage.",Public Health,High,2
+501,"No power in my house for 2 days now, everything is spoiled. I am very angry.",Electricity,High,1
+502,"Wastewater backing up into my toilet from the main sewer line. Pls fix this fast.",Water,High,1
+503,"Garbage collectors skipped my street again. Bin is overflowing and smelly.",Sanitation,Medium,3
+504,"Pothole on the highway near the toll gate is getting bigger and very dangerous.",Roads,High,1
+505,"Need immediate action against the severe rodent problem in our apartment block.",Public Health,Medium,2
+506,"The street lights on our side of the main road are permanently off.",Electricity,Medium,2
+507,"Water is only running for an hour in the morning, not enough for the family.",Water,Medium,4
+508,"The main drainage pipe is blocked and flooding the backyard of my house.",Sanitation,High,2
+509,"New speed breaker installed is too sharp and damaging car tyres.",Roads,Medium,3
+510,"Stray cows are roaming the streets, eating garbage, and creating a huge mess.",Public Health,Medium,3
+511,"Power fluctuates between low and high voltage multiple times a day.",Electricity,Medium,3
+512,"The drinking water tastes foul and looks suspiciously yellow.",Water,High,1
+513,"The public waste bins are broken and waste is spilling out onto the road.",Sanitation,High,1
+514,"The road surface is breaking down into loose gravel near the old market.",Roads,Medium,5
+515,"Open electric box on the footpath is a major electrocution risk. Urgent fix needed.",Public Health,High,1
+516,"My electricity bill has a huge penalty for an issue I already cleared months ago.",Electricity,Low,5
+517,"Water supply is only on for very short, irregular periods during the day.",Water,Medium,4
+518,"No dustbins provided on the main stretch of the shopping road.",Sanitation,Low,7
+519,"The road needs resurfacing near the bridge, it is full of huge cracks.",Roads,Medium,6
+520,"Persistent foul smell from the stagnant water in the open drain in our locality.",Public Health,High,2
+521,"Transformer near the school is making a loud buzzing sound and smoking.",Electricity,High,1
+522,"Illegal water connections are draining the main line and affecting my supply.",Water,Medium,2
+523,"The waste collection truck always comes too early, before 6 am, disturbing sleep.",Sanitation,Medium,3
+524,"Request for a pedestrian crossing near the park entrance has been ignored.",Roads,Medium,5
+525,"Food vendor operating without proper hygiene permits on the main street corner.",Public Health,High,2
+526,"The electricity meter is constantly showing an 'Err' message and needs replacement.",Electricity,Medium,3
+527,"The community water tap is running non-stop, wasting precious water.",Water,High,1
+528,"The communal garbage area is unhygienic and attracting huge groups of flies.",Sanitation,High,1
+529,"The road near the hospital has subsided and formed a dip that collects water.",Roads,Medium,4
+530,"Need action against illegal dumping of building materials on public land.",Public Health,Medium,4
+531,"I've applied to increase the load capacity but no one has checked it yet.",Electricity,Low,6
+532,"The new pipeline is leaking near the junction with the old line.",Water,Medium,3
+533,"The street sweeping is very superficial, only pushing dirt around.",Sanitation,Medium,4
+534,"The road markings for the parking zone are completely faded.",Roads,Low,7
+535,"Uncontrolled growth of weeds in the children's park is a safety concern.",Public Health,Low,6
+536,"A tree branch has fallen onto the electric wires near my house.",Electricity,High,1
+537,"The water supply is often discoloured and smells strongly of sewage.",Water,High,1
+538,"The sanitation workers are leaving behind a lot of litter after emptying the bins.",Sanitation,Medium,3
+539,"The speed breaker outside my house is too gentle and ineffective.",Roads,Low,5
+540,"Excessive noise from a nearby mechanic shop late into the night.",Public Health,Medium,4
+541,"Continuous power cuts are damaging my electrical appliances.",Electricity,Medium,3
+542,"The water quality is so bad it's causing skin irritation.",Water,High,1
+543,"The communal garbage bin is constantly overflowing onto the street.",Sanitation,High,1
+544,"The road is very rough and full of loose stones near the railway crossing.",Roads,Medium,4
+545,"The local medical store is selling expired medicines to people.",Public Health,High,2
+546,"A power cut has been happening every day at the same time for the last week.",Electricity,Medium,4
+547,"Water supply is often interrupted without any notice for hours.",Water,Medium,3
+548,"The waste collection truck is damaging the road surface with its weight.",Sanitation,Medium,4
+549,"The road signs are confusing and contradictory at the city entrance.",Roads,Low,6
+550,"The local market is unhygienic and lacks basic sanitation facilities.",Public Health,Medium,4
+551,"The electric pole near the gate is leaning heavily towards the road.",Electricity,High,1
+552,"The main water valve is inaccessible due to a large stone placed over it.",Water,Low,5
+553,"The communal waste collection point is too far for elderly residents to use.",Sanitation,Low,8
+554,"The road is very slippery when wet, even with normal tires.",Roads,Medium,3
+555,"A large rat has been seen in the children's playground area.",Public Health,Medium,2
+556,"My electric meter has stopped working completely and needs urgent attention.",Electricity,High,1
+557,"The water tank in our society hasn't been cleaned in several months.",Water,Low,7
+558,"The communal garbage bins are too few for the size of the residential area.",Sanitation,Low,8
+559,"The road near the school is used as a parking lot, blocking traffic.",Roads,Medium,3
+560,"There's a strong smell of burning waste coming from the nearby vacant plot.",Public Health,High,2
+561,"The new electric meter seems to be running too fast, needs a check.",Electricity,Low,4
+562,"The local authority is overcharging for the water bill without explanation.",Water,Low,5
+563,"The sanitation department is not collecting the segregated wet and dry waste separately.",Sanitation,Medium,4
+564,"The bus stop shed is broken and offers no protection from sun or rain.",Roads,Low,7
+565,"The local park is overgrown and full of tall grass, hiding litter.",Public Health,Low,6
+566,"The main electric line has a visible tear in the insulation.",Electricity,High,1
+567,"Water supply is intermittent, sometimes flowing, sometimes stopping abruptly.",Water,Medium,4
+568,"The sanitation workers are not cleaning the back lanes, only the main street.",Sanitation,Medium,4
+569,"The pavement is completely broken and overgrown with thorny weeds.",Roads,Low,7
+570,"The constant noise from the construction site starts too early, at 6 AM.",Public Health,Medium,4
+571,"My neighbour is connecting an unauthorized line to the main electric supply.",Electricity,High,2
+572,"The tap water has a strong earthy and metallic taste, not good.",Water,Medium,3
+573,"The area around the public bins is full of waste that has been scattered by animals.",Sanitation,Medium,3
+574,"The road surface near the school is completely worn out and full of holes.",Roads,High,1
+575,"Unlicensed street vendors are causing huge traffic congestion near the market.",Public Health,Medium,4
+576,"The street light outside my house is dim and flickers constantly.",Electricity,Medium,2
+577,"We are receiving very low water pressure in the evenings.",Water,Medium,3
+578,"The sanitation department is not providing enough large bins for community events.",Sanitation,Low,8
+579,"The road near the college is too narrow and needs traffic flow optimization.",Roads,Medium,5
+580,"A huge number of crows are gathering around the open garbage area.",Public Health,Medium,3
+581,"I have been without power for over 8 hours now. When will it be fixed?",Electricity,High,1
+582,"The water main pipe is exposed and causing a massive leak on the street.",Water,High,1
+583,"The communal garbage bin is too small and is always overflowing.",Sanitation,Medium,4
+584,"A large crack is visible across the main road near the flyover.",Roads,High,1
+585,"The local health center is constantly running out of basic medical supplies.",Public Health,Medium,5
+586,"The electric pole near the park is tilted and looks like it could fall any moment.",Electricity,High,1
+587,"Water supply is only available for 1 hour in the morning, which is insufficient.",Water,Medium,4
+588,"The sanitation truck is consistently late, arriving after 11 AM.",Sanitation,Medium,3
+589,"The traffic signal at the junction of 1st and 3rd Avenue is out of order.",Roads,High,1
+590,"A huge accumulation of stagnant water is breeding mosquitoes in the vacant plot.",Public Health,High,2
+591,"The electric meter reading seems inaccurate, too high for my usage.",Electricity,Low,5
+592,"The water quality is acceptable but the pressure is consistently too low to use the washing machine.",Water,Medium,4
+593,"The communal waste collection point is unhygienic and attracts stray dogs.",Sanitation,Medium,3
+594,"The road near the bus stand is severely damaged and full of massive potholes.",Roads,High,1
+595,"Too much noise from the nearby industrial area, even on weekends.",Public Health,Medium,4
+596,"A loose electric wire is dangling over the main road, very dangerous.",Electricity,High,1
+597,"The water supply has been cut off without any prior notice for the second time this week.",Water,High,1
+598,"The sanitation workers are leaving behind large plastic bags of garbage after emptying the large bins.",Sanitation,Medium,3
+599,"The road sign for the nearby monument is confusing and misleading.",Roads,Low,6
+600,"The public park is full of litter and unmaintained grass, a tripping hazard.",Public Health,Low,7
+601,"The electric pole near my house has unauthorized advertisements pasted all over it.",Electricity,Low,5
+602,"Water is leaking badly from the main supply line near the roundabout.",Water,High,1
+603,"The sanitation department hasn't collected the dry waste for a month.",Sanitation,Low,8
+604,"The road is too narrow and needs traffic calming measures to slow down speeding cars.",Roads,Medium,5
+605,"Unlicensed food stalls are operating right next to the open drain.",Public Health,High,2
+606,"The electric meter box is broken and the wiring is exposed.",Electricity,High,1
+607,"The water supply is often brown and sludgy after the pump starts.",Water,Medium,2
+608,"The communal garbage area is covered in liquid waste and smells horrible.",Sanitation,High,1
+609,"The road near the temple is completely broken up and difficult to drive on.",Roads,High,2
+610,"The local public health center is always overcrowded and lacks basic facilities.",Public Health,Medium,5
+611,"Frequent power cuts are disrupting my remote work schedule badly.",Electricity,Medium,3
+612,"The water pressure is almost non-existent in the afternoon hours.",Water,Medium,4
+613,"The sanitation truck makes a terrible noise every morning at 5:30 AM.",Sanitation,Medium,3
+614,"The road markings for the school zone are completely faded out.",Roads,Medium,3
+615,"A number of stray dogs are gathering near the public dustbins and making a mess.",Public Health,Medium,3
+616,"The electric wiring running up my building is old and decaying.",Electricity,Medium,4
+617,"The water supply is often cut off without warning for emergency repairs.",Water,Medium,3
+618,"The communal waste collection point is unhygienic and covered in flies.",Sanitation,High,1
+619,"A massive sinkhole has appeared on the service road near the bypass.",Roads,High,1
+620,"The local pond is full of garbage and needs immediate cleaning.",Public Health,Medium,5
+621,"The street light outside my house is not working for the past week.",Electricity,Low,7
+622,"The water quality is so poor that it leaves white residue in the pipes.",Water,Medium,5
+623,"The sanitation workers are not cleaning the back alleys of the market area.",Sanitation,Medium,4
+624,"The road near the park is very uneven and causes vehicles to shake badly.",Roads,Medium,4
+625,"Uncontrolled open burning of garbage in the vacant lot is causing heavy smoke.",Public Health,High,2
+626,"The electric meter reading is completely wrong, I was overcharged last month.",Electricity,Low,5
+627,"The water supply schedule is not respected at all, times are completely random.",Water,Medium,4
+628,"The communal dumpster is always overflowing and is a huge eyesore.",Sanitation,Medium,3
+629,"The road signs for the one-way street are missing, causing confusion.",Roads,Medium,2
+630,"The local park is constantly littered with food wrappers and plastic bags.",Public Health,Medium,3
+631,"The power cable running across my house is sagging dangerously low.",Electricity,High,1
+632,"The main water valve for the society is inaccessible due to construction debris.",Water,Low,6
+633,"The sanitation workers are refusing to take large cardboard boxes.",Sanitation,Medium,4
+634,"The pavement is completely broken and overgrown with weeds, a tripping hazard.",Roads,Low,7
+635,"Noise from the nearby construction site is exceeding all legal limits.",Public Health,Medium,4
+636,"My electric bill hasn't arrived this month. How do I pay?",Electricity,Low,4
+637,"The water supply is erratic, sometimes it comes, sometimes it doesn't.",Water,Medium,4
+638,"The communal waste collection point is too close to residential houses.",Sanitation,Medium,3
+639,"The speed breaker outside the school is too high and dangerous for low vehicles.",Roads,Medium,4
+640,"The lack of proper street lighting in the park attracts anti-social elements.",Public Health,Medium,5
+641,"The electric pole near the corner is tilted precariously and looks like it will fall.",Electricity,High,1
+642,"Water is leaking from the underground pipe, causing a constant puddle on the street.",Water,Medium,3
+643,"The public bins are constantly broken and need immediate replacement.",Sanitation,Medium,5
+644,"The road near the temple is too narrow and needs widening urgently.",Roads,Low,10
+645,"A huge gathering of stray dogs is making the street unsafe for children.",Public Health,Medium,3
+646,"The power cable to my house is frayed and exposed, a major fire risk.",Electricity,High,1
+647,"The water supply is often yellowish and smells strongly of sewage.",Water,High,1
+648,"The communal garbage area is unhygienic and attracts a huge number of rats.",Sanitation,High,1
+649,"The road near the flyover has developed massive, vehicle-breaking potholes.",Roads,High,1
+650,"The local public health center is constantly running out of anti-rabies vaccine.",Public Health,Medium,5
+651,"The street light outside my house is on all day long, wasting electricity.",Electricity,Low,5
+652,"The water main pipe is exposed and damaged by constant car traffic.",Water,High,1
+653,"The sanitation workers are leaving behind large plastic bags of garbage.",Sanitation,Medium,3
+654,"The road near the school is very uneven and causes cars to lose control.",Roads,Medium,4
+655,"Too much dust and dirt generated by the unpaved section of the road.",Public Health,Medium,4
+656,"My electric meter is constantly showing an error message, needs immediate checking.",Electricity,High,1
+657,"The water supply is often interrupted for hours without any warning.",Water,Medium,3
+658,"The communal waste collection point is too far for elderly residents to walk to.",Sanitation,Low,8
+659,"The road markings for the bus lane have completely faded out.",Roads,Low,7
+660,"The local park is overgrown and full of weeds, a haven for insects.",Public Health,Low,6
+661,"The electric pole near my house is being used for illegal cable TV connections.",Electricity,Low,6
+662,"Water is leaking from the main supply line near the roundabout.",Water,High,1
+663,"The sanitation department hasn't collected the dry waste for over a month now.",Sanitation,Low,8
+664,"The road is too narrow and needs traffic calming measures installed immediately.",Roads,Medium,5
+665,"Unlicensed food stalls are operating right next to the open drain. Very bad.",Public Health,High,2
+666,"The electric meter box is broken and the wiring is completely exposed to rain.",Electricity,High,1
+667,"The water supply is often brown and sludgy after the pump runs.",Water,Medium,2
+668,"The communal garbage area is covered in liquid waste and smells awful.",Sanitation,High,1
+669,"The road near the temple is completely broken up and difficult to drive on.",Roads,High,2
+670,"The local public health center is always overcrowded and lacks basic facilities.",Public Health,Medium,5
+671,"Frequent power cuts are disrupting my remote work schedule badly.",Electricity,Medium,3
+672,"The water pressure is almost non-existent in the afternoon hours.",Water,Medium,4
+673,"The sanitation truck makes a terrible noise every morning at 5:30 AM.",Sanitation,Medium,3
+674,"The road markings for the school zone are completely faded out.",Roads,Medium,3
+675,"A number of stray dogs are gathering near the public dustbins and making a mess.",Public Health,Medium,3
+676,"The electric wiring running up my building is old and decaying.",Electricity,Medium,4
+677,"The water supply is often cut off without warning for emergency repairs.",Water,Medium,3
+678,"The communal waste collection point is unhygienic and covered in flies.",Sanitation,High,1
+679,"A massive sinkhole has appeared on the service road near the bypass.",Roads,High,1
+680,"The local pond is full of garbage and needs immediate cleaning.",Public Health,Medium,5
+681,"The street light outside my house is not working for the past week.",Electricity,Low,7
+682,"The water quality is so poor that it leaves white residue in the pipes.",Water,Medium,5
+683,"The sanitation workers are not cleaning the back alleys of the market area.",Sanitation,Medium,4
+684,"The road near the park is very uneven and causes vehicles to shake badly.",Roads,Medium,4
+685,"Uncontrolled open burning of garbage in the vacant lot is causing heavy smoke.",Public Health,High,2
+686,"The electric meter reading is completely wrong, I was overcharged last month.",Electricity,Low,5
+687,"The water supply schedule is not respected at all, times are completely random.",Water,Medium,4
+688,"The communal dumpster is always overflowing and is a huge eyesore.",Sanitation,Medium,3
+689,"The road signs for the one-way street are missing, causing confusion.",Roads,Medium,2
+690,"The local park is constantly littered with food wrappers and plastic bags.",Public Health,Medium,3
+691,"The power cable running across my house is sagging dangerously low.",Electricity,High,1
+692,"The main water valve for the society is inaccessible due to construction debris.",Water,Low,6
+693,"The sanitation workers are refusing to take large cardboard boxes.",Sanitation,Medium,4
+694,"The pavement is completely broken and overgrown with weeds, a tripping hazard.",Roads,Low,7
+695,"Noise from the nearby construction site is exceeding all legal limits.",Public Health,Medium,4
+696,"My electric bill hasn't arrived this month. How do I pay?",Electricity,Low,4
+697,"The water supply is erratic, sometimes it comes, sometimes it doesn't.",Water,Medium,4
+698,"The communal waste collection point is too close to residential houses.",Sanitation,Medium,3
+699,"The speed breaker outside the school is too high and dangerous for low vehicles.",Roads,Medium,4
+700,"The lack of proper street lighting in the park attracts anti-social elements.",Public Health,Medium,5
+701,"The electric pole near the corner is tilted precariously and looks like it will fall.",Electricity,High,1
+702,"Water is leaking from the underground pipe, causing a constant puddle on the street.",Water,Medium,3
+703,"The public bins are constantly broken and need immediate replacement.",Sanitation,Medium,5
+704,"The road near the temple is too narrow and needs widening urgently.",Roads,Low,10
+705,"A huge gathering of stray dogs is making the street unsafe for children.",Public Health,Medium,3
+706,"The power cable to my house is frayed and exposed, a major fire risk.",Electricity,High,1
+707,"The water supply is often yellowish and smells strongly of sewage.",Water,High,1
+708,"The communal garbage area is unhygienic and attracts a huge number of rats.",Sanitation,High,1
+709,"The road near the flyover has developed massive, vehicle-breaking potholes.",Roads,High,1
+710,"The local public health center is constantly running out of anti-rabies vaccine.",Public Health,Medium,5
+711,"The street light outside my house is on all day long, wasting electricity.",Electricity,Low,5
+712,"The water main pipe is exposed and damaged by constant car traffic.",Water,High,1
+713,"The sanitation workers are leaving behind large plastic bags of garbage.",Sanitation,Medium,3
+714,"The road near the school is very uneven and causes cars to lose control.",Roads,Medium,4
+715,"Too much dust and dirt generated by the unpaved section of the road.",Public Health,Medium,4
+716,"My electric meter is constantly showing an error message, needs immediate checking.",Electricity,High,1
+717,"The water supply is often interrupted for hours without any warning.",Water,Medium,3
+718,"The communal waste collection point is too far for elderly residents to walk to.",Sanitation,Low,8
+719,"The road markings for the bus lane have completely faded out.",Roads,Low,7
+720,"The local park is overgrown and full of weeds, a haven for insects.",Public Health,Low,6
+721,"The electric pole near my house is being used for illegal cable TV connections.",Electricity,Low,6
+722,"Water is leaking from the main supply line near the roundabout.",Water,High,1
+723,"The sanitation department hasn't collected the dry waste for over a month now.",Sanitation,Low,8
+724,"The road is too narrow and needs traffic calming measures installed immediately.",Roads,Medium,5
+725,"Unlicensed food stalls are operating right next to the open drain. Very bad.",Public Health,High,2
+726,"The electric meter box is broken and the wiring is completely exposed to rain.",Electricity,High,1
+727,"The water supply is often brown and sludgy after the pump runs.",Water,Medium,2
+728,"The communal garbage area is covered in liquid waste and smells awful.",Sanitation,High,1
+729,"The road near the temple is completely broken up and difficult to drive on.",Roads,High,2
+730,"The local public health center is always overcrowded and lacks basic facilities.",Public Health,Medium,5
+731,"Frequent power cuts are disrupting my remote work schedule badly.",Electricity,Medium,3
+732,"The water pressure is almost non-existent in the afternoon hours.",Water,Medium,4
+733,"The sanitation truck makes a terrible noise every morning at 5:30 AM.",Sanitation,Medium,3
+734,"The road markings for the school zone are completely faded out.",Roads,Medium,3
+735,"A number of stray dogs are gathering near the public dustbins and making a mess.",Public Health,Medium,3
+770,"The local public health center is constantly running out of anti-rabies vaccine.",Public Health,Medium,5
+771,"The street light outside my house is on all day long, wasting electricity.",Electricity,Low,5
+772,"The water main pipe is exposed and damaged by constant car traffic.",Water,High,1
+773,"The sanitation workers are leaving behind large plastic bags of garbage.",Sanitation,Medium,3
+774,"The road near the school is very uneven and causes cars to lose control.",Roads,Medium,4
+775,"Too much dust and dirt generated by the unpaved section of the road.",Public Health,Medium,4
+776,"My electric meter is constantly showing an error message, needs immediate checking.",Electricity,High,1
+777,"The water supply is often interrupted for hours without any warning.",Water,Medium,3
+778,"The communal waste collection point is too far for elderly residents to walk to.",Sanitation,Low,8
+779,"The road markings for the bus lane have completely faded out.",Roads,Low,7
+780,"The local park is overgrown and full of weeds, a haven for insects.",Public Health,Low,6
+781,"The electric pole near my house is being used for illegal cable TV connections.",Electricity,Low,6
+782,"Water is leaking from the main supply line near the roundabout.",Water,High,1
+783,"The sanitation department hasn't collected the dry waste for over a month now.",Sanitation,Low,8
+784,"The road is too narrow and needs traffic calming measures installed immediately.",Roads,Medium,5
+785,"Unlicensed food stalls are operating right next to the open drain. Very bad.",Public Health,High,2
+786,"The electric meter box is broken and the wiring is completely exposed to rain.",Electricity,High,1
+787,"The water supply is often brown and sludgy after the pump runs.",Water,Medium,2
+788,"The communal garbage area is covered in liquid waste and smells awful.",Sanitation,High,1
+789,"The road near the temple is completely broken up and difficult to drive on.",Roads,High,2
+790,"The local public health center is always overcrowded and lacks basic facilities.",Public Health,Medium,5
+791,"Frequent power cuts are disrupting my remote work schedule badly.",Electricity,Medium,3
+792,"The water pressure is almost non-existent in the afternoon hours.",Water,Medium,4
+793,"The sanitation truck makes a terrible noise every morning at 5:30 AM.",Sanitation,Medium,3
+794,"The road markings for the school zone are completely faded out.",Roads,Medium,3
+795,"A number of stray dogs are gathering near the public dustbins and making a mess.",Public Health,Medium,3
+796,"The electric wiring running up my building is old and decaying.",Electricity,Medium,4
+797,"The water supply is often cut off without warning for emergency repairs.",Water,Medium,3
+798,"The communal waste collection point is unhygienic and covered in flies.",Sanitation,High,1
+799,"A massive sinkhole has appeared on the service road near the bypass.",Roads,High,1
+800,"The local pond is full of garbage and needs immediate cleaning.",Public Health,Medium,5
+801,"The street light outside my house is not working for the past week.",Electricity,Low,7
+802,"The water quality is so poor that it leaves white residue in the pipes.",Water,Medium,5
+803,"The sanitation workers are not cleaning the back alleys of the market area.",Sanitation,Medium,4
+804,"The road near the park is very uneven and causes vehicles to shake badly.",Roads,Medium,4
+805,"Uncontrolled open burning of garbage in the vacant lot is causing heavy smoke.",Public Health,High,2
+806,"The electric meter reading is completely wrong, I was overcharged last month.",Electricity,Low,5
+807,"The water supply schedule is not respected at all, times are completely random.",Water,Medium,4
+808,"The communal dumpster is always overflowing and is a huge eyesore.",Sanitation,Medium,3
+809,"The road signs for the one-way street are missing, causing confusion.",Roads,Medium,2
+810,"The local park is constantly littered with food wrappers and plastic bags.",Public Health,Medium,3
+811,"The power cable running across my house is sagging dangerously low.",Electricity,High,1
+812,"The main water valve for the society is inaccessible due to construction debris.",Water,Low,6
+813,"The sanitation workers are refusing to take large cardboard boxes.",Sanitation,Medium,4
+814,"The pavement is completely broken and overgrown with weeds, a tripping hazard.",Roads,Low,7
+815,"Noise from the nearby construction site is exceeding all legal limits.",Public Health,Medium,4
+816,"My electric bill hasn't arrived this month. How do I pay?",Electricity,Low,4
+817,"The water supply is erratic, sometimes it comes, sometimes it doesn't.",Water,Medium,4
+818,"The communal waste collection point is too close to residential houses.",Sanitation,Medium,3
+819,"The speed breaker outside the school is too high and dangerous for low vehicles.",Roads,Medium,4
+820,"The lack of proper street lighting in the park attracts anti-social elements.",Public Health,Medium,5
+821,"The electric pole near the corner is tilted precariously and looks like it will fall.",Electricity,High,1
+822,"Water is leaking from the underground pipe, causing a constant puddle on the street.",Water,Medium,3
+823,"The public bins are constantly broken and need immediate replacement.",Sanitation,Medium,5
+824,"The road near the temple is too narrow and needs widening urgently.",Roads,Low,10
+825,"A huge gathering of stray dogs is making the street unsafe for children.",Public Health,Medium,3
+826,"The power cable to my house is frayed and exposed, a major fire risk.",Electricity,High,1
+827,"The water supply is often yellowish and smells strongly of sewage.",Water,High,1
+828,"The communal garbage area is unhygienic and attracts a huge number of rats.",Sanitation,High,1
+829,"The road near the flyover has developed massive, vehicle-breaking potholes.",Roads,High,1
+830,"The local public health center is constantly running out of anti-rabies vaccine.",Public Health,Medium,5
+831,"The street light outside my house is on all day long, wasting electricity.",Electricity,Low,5
+832,"The water main pipe is exposed and damaged by constant car traffic.",Water,High,1
+833,"The sanitation workers are leaving behind large plastic bags of garbage.",Sanitation,Medium,3
+834,"The road near the school is very uneven and causes cars to lose control.",Roads,Medium,4
+835,"Too much dust and dirt generated by the unpaved section of the road.",Public Health,Medium,4
+836,"My electric meter is constantly showing an error message, needs immediate checking.",Electricity,High,1
+837,"The water supply is often interrupted for hours without any warning.",Water,Medium,3
+838,"The communal waste collection point is too far for elderly residents to walk to.",Sanitation,Low,8
+839,"The road markings for the bus lane have completely faded out.",Roads,Low,7
+840,"The local park is overgrown and full of weeds, a haven for insects.",Public Health,Low,6
+841,"The electric pole near my house is being used for illegal cable TV connections.",Electricity,Low,6
+842,"Water is leaking from the main supply line near the roundabout.",Water,High,1
+843,"The sanitation department hasn't collected the dry waste for over a month now.",Sanitation,Low,8
+844,"The road is too narrow and needs traffic calming measures installed immediately.",Roads,Medium,5
+845,"Unlicensed food stalls are operating right next to the open drain. Very bad.",Public Health,High,2
+846,"The electric meter box is broken and the wiring is completely exposed to rain.",Electricity,High,1
+847,"The water supply is often brown and sludgy after the pump runs.",Water,Medium,2
+848,"The communal garbage area is covered in liquid waste and smells awful.",Sanitation,High,1
+849,"The road near the temple is completely broken up and difficult to drive on.",Roads,High,2
+850,"The local public health center is always overcrowded and lacks basic facilities.",Public Health,Medium,5
+851,"Frequent power cuts are disrupting my remote work schedule badly.",Electricity,Medium,3
+852,"The water pressure is almost non-existent in the afternoon hours.",Water,Medium,4
+853,"The sanitation truck makes a terrible noise every morning at 5:30 AM.",Sanitation,Medium,3
+854,"The road markings for the school zone are completely faded out.",Roads,Medium,3
+855,"A number of stray dogs are gathering near the public dustbins and making a mess.",Public Health,Medium,3
+856,"The electric wiring running up my building is old and decaying.",Electricity,Medium,4
+857,"The water supply is often cut off without warning for emergency repairs.",Water,Medium,3
+858,"The communal waste collection point is unhygienic and covered in flies.",Sanitation,High,1
+859,"A massive sinkhole has appeared on the service road near the bypass.",Roads,High,1
+860,"The local pond is full of garbage and needs immediate cleaning.",Public Health,Medium,5
+861,"The street light outside my house is not working for the past week.",Electricity,Low,7
+862,"The water quality is so poor that it leaves white residue in the pipes.",Water,Medium,5
+863,"The sanitation workers are not cleaning the back alleys of the market area.",Sanitation,Medium,4
+864,"The road near the park is very uneven and causes vehicles to shake badly.",Roads,Medium,4
+865,"Uncontrolled open burning of garbage in the vacant lot is causing heavy smoke.",Public Health,High,2
+866,"The electric meter reading is completely wrong, I was overcharged last month.",Electricity,Low,5
+867,"The water supply schedule is not respected at all, times are completely random.",Water,Medium,4
+868,"The communal dumpster is always overflowing and is a huge eyesore.",Sanitation,Medium,3
+869,"The road signs for the one-way street are missing, causing confusion.",Roads,Medium,2
+870,"The local park is constantly littered with food wrappers and plastic bags.",Public Health,Medium,3
+871,"The power cable running across my house is sagging dangerously low.",Electricity,High,1
+872,"The main water valve for the society is inaccessible due to construction debris.",Water,Low,6
+873,"The sanitation workers are refusing to take large cardboard boxes.",Sanitation,Medium,4
+874,"The pavement is completely broken and overgrown with weeds, a tripping hazard.",Roads,Low,7
+875,"Noise from the nearby construction site is exceeding all legal limits.",Public Health,Medium,4
+876,"My electric bill hasn't arrived this month. How do I pay?",Electricity,Low,4
+877,"The water supply is erratic, sometimes it comes, sometimes it doesn't.",Water,Medium,4
+878,"The communal waste collection point is too close to residential houses.",Sanitation,Medium,3
+879,"The speed breaker outside the school is too high and dangerous for low vehicles.",Roads,Medium,4
+880,"The lack of proper street lighting in the park attracts anti-social elements.",Public Health,Medium,5
+881,"The electric pole near the corner is tilted precariously and looks like it will fall.",Electricity,High,1
+882,"Water is leaking from the underground pipe, causing a constant puddle on the street.",Water,Medium,3
+883,"The public bins are constantly broken and need immediate replacement.",Sanitation,Medium,5
+884,"The road near the temple is too narrow and needs widening urgently.",Roads,Low,10
+885,"A huge gathering of stray dogs is making the street unsafe for children.",Public Health,Medium,3
+886,"The power cable to my house is frayed and exposed, a major fire risk.",Electricity,High,1
+887,"The water supply is often yellowish and smells strongly of sewage.",Water,High,1
+888,"The communal garbage area is unhygienic and attracts a huge number of rats.",Sanitation,High,1
+889,"The road near the flyover has developed massive, vehicle-breaking potholes.",Roads,High,1
+890,"The local public health center is constantly running out of anti-rabies vaccine.",Public Health,Medium,5
+891,"The street light outside my house is on all day long, wasting electricity.",Electricity,Low,5
+892,"The water main pipe is exposed and damaged by constant car traffic.",Water,High,1
+893,"The sanitation workers are leaving behind large plastic bags of garbage.",Sanitation,Medium,3
+894,"The road near the school is very uneven and causes cars to lose control.",Roads,Medium,4
+895,"Too much dust and dirt generated by the unpaved section of the road.",Public Health,Medium,4
+896,"My electric meter is constantly showing an error message, needs immediate checking.",Electricity,High,1
+897,"The water supply is often interrupted for hours without any warning.",Water,Medium,3
+898,"The communal waste collection point is too far for elderly residents to walk to.",Sanitation,Low,8
+899,"The road markings for the bus lane have completely faded out.",Roads,Low,7
+900,"The local park is overgrown and full of weeds, a haven for insects.",Public Health,Low,6
+901,"The electric pole near my house is being used for illegal cable TV connections.",Electricity,Low,6
+902,"Water is leaking from the main supply line near the roundabout.",Water,High,1
+903,"The sanitation department hasn't collected the dry waste for over a month now.",Sanitation,Low,8
+904,"The road is too narrow and needs traffic calming measures installed immediately.",Roads,Medium,5
+905,"Unlicensed food stalls are operating right next to the open drain. Very bad.",Public Health,High,2
+906,"The electric meter box is broken and the wiring is completely exposed to rain.",Electricity,High,1
+907,"The water supply is often brown and sludgy after the pump runs.",Water,Medium,2
+908,"The communal garbage area is covered in liquid waste and smells awful.",Sanitation,High,1
+909,"The road near the temple is completely broken up and difficult to drive on.",Roads,High,2
+910,"The local public health center is always overcrowded and lacks basic facilities.",Public Health,Medium,5
+911,"Frequent power cuts are disrupting my remote work schedule badly.",Electricity,Medium,3
+912,"The water pressure is almost non-existent in the afternoon hours.",Water,Medium,4
+913,"The sanitation truck makes a terrible noise every morning at 5:30 AM.",Sanitation,Medium,3
+914,"The road markings for the school zone are completely faded out.",Roads,Medium,3
+915,"A number of stray dogs are gathering near the public dustbins and making a mess.",Public Health,Medium,3
+916,"The electric wiring running up my building is old and decaying.",Electricity,Medium,4
+917,"The water supply is often cut off without warning for emergency repairs.",Water,Medium,3
+918,"The communal waste collection point is unhygienic and covered in flies.",Sanitation,High,1
+919,"A massive sinkhole has appeared on the service road near the bypass.",Roads,High,1
+920,"The local pond is full of garbage and needs immediate cleaning.",Public Health,Medium,5
+921,"The street light outside my house is not working for the past week.",Electricity,Low,7
+922,"The water quality is so poor that it leaves white residue in the pipes.",Water,Medium,5
+923,"The sanitation workers are not cleaning the back alleys of the market area.",Sanitation,Medium,4
+924,"The road near the park is very uneven and causes vehicles to shake badly.",Roads,Medium,4
+925,"Uncontrolled open burning of garbage in the vacant lot is causing heavy smoke.",Public Health,High,2
+926,"The electric meter reading is completely wrong, I was overcharged last month.",Electricity,Low,5
+927,"The water supply schedule is not respected at all, times are completely random.",Water,Medium,4
+928,"The communal dumpster is always overflowing and is a huge eyesore.",Sanitation,Medium,3
+929,"The road signs for the one-way street are missing, causing confusion.",Roads,Medium,2
+930,"The local park is constantly littered with food wrappers and plastic bags.",Public Health,Medium,3
+931,"The power cable running across my house is sagging dangerously low.",Electricity,High,1
+932,"The main water valve for the society is inaccessible due to construction debris.",Water,Low,6
+933,"The sanitation workers are refusing to take large cardboard boxes.",Sanitation,Medium,4
+934,"The pavement is completely broken and overgrown with weeds, a tripping hazard.",Roads,Low,7
+935,"Noise from the nearby construction site is exceeding all legal limits.",Public Health,Medium,4
+936,"My electric bill hasn't arrived this month. How do I pay?",Electricity,Low,4
+937,"The water supply is erratic, sometimes it comes, sometimes it doesn't.",Water,Medium,4
+938,"The communal waste collection point is too close to residential houses.",Sanitation,Medium,3
+939,"The speed breaker outside the school is too high and dangerous for low vehicles.",Roads,Medium,4
+940,"The lack of proper street lighting in the park attracts anti-social elements.",Public Health,Medium,5
+941,"The electric pole near the corner is tilted precariously and looks like it will fall.",Electricity,High,1
+942,"Water is leaking from the underground pipe, causing a constant puddle on the street.",Water,Medium,3
+943,"The public bins are constantly broken and need immediate replacement.",Sanitation,Medium,5
+944,"The road near the temple is too narrow and needs widening urgently.",Roads,Low,10
+945,"A huge gathering of stray dogs is making the street unsafe for children.",Public Health,Medium,3
+946,"The power cable to my house is frayed and exposed, a major fire risk.",Electricity,High,1
+947,"The water supply is often yellowish and smells strongly of sewage.",Water,High,1
+948,"The communal garbage area is unhygienic and attracts a huge number of rats.",Sanitation,High,1
+949,"The road near the flyover has developed massive, vehicle-breaking potholes.",Roads,High,1
+950,"The local public health center is constantly running out of anti-rabies vaccine.",Public Health,Medium,5
+951,"The street light outside my house is on all day long, wasting electricity.",Electricity,Low,5
+952,"The water main pipe is exposed and damaged by constant car traffic.",Water,High,1
+953,"The sanitation workers are leaving behind large plastic bags of garbage.",Sanitation,Medium,3
+954,"The road near the school is very uneven and causes cars to lose control.",Roads,Medium,4
+955,"Too much dust and dirt generated by the unpaved section of the road.",Public Health,Medium,4
+956,"My electric meter is constantly showing an error message, needs immediate checking.",Electricity,High,1
+957,"The water supply is often interrupted for hours without any warning.",Water,Medium,3
+958,"The communal waste collection point is too far for elderly residents to walk to.",Sanitation,Low,8
+999,"The speed breaker outside the school is too high and dangerous for low vehicles.",Roads,Medium,4
+1000,"The lack of proper street lighting in the park attracts anti-social elements.",Public Health,Medium,5

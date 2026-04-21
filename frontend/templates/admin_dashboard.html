@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Admin Dashboard{% endblock %}
+{% block content %}
+<h2>Admin Dashboard</h2>
+<p>Monitor complaint activity, department load, and system workflow health.</p>
+{% include "_stats.html" %}
+<div class="grid two">
+  <section class="panel">
+    <h3>Department Counts</h3>
+    <table>
+      <thead><tr><th>Department</th><th>Total</th></tr></thead>
+      <tbody>
+        {% for row in dept_counts %}
+          <tr><td>{{ row.label }}</td><td>{{ row.total }}</td></tr>
+        {% else %}
+          <tr><td colspan="2" class="muted">No complaint data yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </section>
+  <section class="panel">
+    <h3>Admin Actions</h3>
+    <div class="actions">
+      <a class="button" href="{{ url_for('admin_complaints') }}">Manage Complaints</a>
+      <a class="button secondary" href="{{ url_for('admin_users') }}">Manage Users</a>
+      <a class="button secondary" href="{{ url_for('admin_reports') }}">View Reports</a>
+    </div>
+  </section>
+</div>
+<section class="panel">
+  <h3>Recent Complaints</h3>
+  {% set complaints = recent %}
+  {% include "_complaints_table.html" %}
+</section>
+{% endblock %}

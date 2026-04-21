@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Submit Complaint{% endblock %}
+{% block content %}
+<div class="panel">
+  <h2>Submit Civic Complaint</h2>
+  <p>The ML module will analyze the description and route it to the correct municipal department.</p>
+  <form method="post">
+    <div class="field">
+      <label for="title">Complaint Title</label>
+      <input id="title" name="title" placeholder="Streetlight not working near bus stop" required>
+    </div>
+    <div class="field">
+      <label for="location">Location</label>
+      <input id="location" name="location" placeholder="Ward 8, Lake Road" required>
+    </div>
+    <div class="field">
+      <label for="description">Description</label>
+      <textarea id="description" name="description" placeholder="Describe the issue, impact, and how long it has been happening." required></textarea>
+    </div>
+    <button type="submit">Submit and Analyze</button>
+  </form>
+</div>
+{% endblock %}

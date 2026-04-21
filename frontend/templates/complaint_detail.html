@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Complaint #{{ complaint.id }}{% endblock %}
+{% block content %}
+<div class="grid two">
+  <section class="panel">
+    <h2>#{{ complaint.id }} {{ complaint.title }}</h2>
+    <p>{{ complaint.description }}</p>
+    <table>
+      <tr><th>Location</th><td>{{ complaint.location }}</td></tr>
+      <tr><th>Citizen</th><td>{{ complaint.citizen_name }} ({{ complaint.citizen_email }})</td></tr>
+      <tr><th>Department</th><td>{{ complaint.department_name or complaint.predicted_department }}</td></tr>
+      <tr><th>Assigned Officer</th><td>{{ complaint.officer_name or "Unassigned" }}</td></tr>
+      <tr><th>Severity</th><td><span class="badge {{ complaint.urgency_score|priority }}">{{ complaint.severity }}</span></td></tr>
+      <tr><th>Urgency Score</th><td>{{ "%.2f"|format(complaint.urgency_score) }}</td></tr>
+      <tr><th>Status</th><td><span class="badge">{{ complaint.status }}</span></td></tr>
+      <tr><th>Created</th><td>{{ complaint.created_at }}</td></tr>
+    </table>
+  </section>
+
+  {% if can_update %}
+  <section class="panel">
+    <h2>Update Status</h2>
+    <form method="post">
+      <div class="field">
+        <label for="status">Status</label>
+        <select id="status" name="status">
+          {% for status in statuses %}
+            <option value="{{ status }}" {% if status == complaint.status %}selected{% endif %}>{{ status }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="field">
+        <label for="note">Progress Note</label>
+        <textarea id="note" name="note" placeholder="Add action taken or next step."></textarea>
+      </div>
+      <button type="submit">Save Update</button>
+    </form>
+  </section>
+  {% endif %}
+</div>
+
+<section class="panel">
+  <h2>Status History</h2>
+  <div class="timeline">
+    {% for update in updates %}
+      <div class="timeline-item">
+        <strong>{{ update.new_status }}</strong>
+        <span class="muted">by {{ update.user_name }} ({{ update.user_role }}) on {{ update.created_at }}</span>
+        {% if update.old_status %}<div class="muted">Changed from {{ update.old_status }}</div>{% endif %}
+        {% if update.note %}<p>{{ update.note }}</p>{% endif %}
+      </div>
+    {% else %}
+      <p class="muted">No status updates yet.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

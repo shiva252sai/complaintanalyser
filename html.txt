@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CivicSense AI — Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7f9fb; --card:#ffffff; --text:#111827; --muted:#58616a;
+      --accent:#0f766e; --accent-2:#ff8a00; --success:#16a34a; --danger:#ef4444;
+      --radius:12px; --container:1100px;
+      --focus: 3px solid rgba(15,118,110,0.12);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:var(--text);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--container);margin:40px auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo-mark{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0ea5a1);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{color:var(--muted);margin-left:18px;text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:start}
+    h1{font-size:28px;margin:0 0 12px;line-height:1.05}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .hero-card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+
+    /* Demo widget */
+    .demo-area{display:flex;flex-direction:column;gap:12px}
+    textarea{width:100%;min-height:120px;padding:12px;border-radius:8px;border:1px solid #e6eef2;font-size:15px}
+    .controls{display:flex;gap:10px;align-items:center}
+    button{background:var(--accent);color:white;border:0;padding:10px 14px;border-radius:8px;font-weight:600;cursor:pointer}
+    button[aria-busy="true"]{opacity:0.7;cursor:wait}
+    .result{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:8px;border:1px solid #eef6f5;background:linear-gradient(180deg,rgba(15,118,110,0.03),transparent)}
+    .result-row{display:flex;justify-content:space-between;align-items:center}
+    .badge{padding:6px 10px;border-radius:999px;font-weight:700}
+    .dept{background:rgba(15,118,110,0.12);color:var(--accent)}
+    .sev{background:rgba(255,138,0,0.12);color:var(--accent-2)}
+
+    .urgency-bar{height:12px;background:#e6eef2;border-radius:8px;position:relative;overflow:hidden}
+    .urgency-fill{height:100%;background:linear-gradient(90deg,var(--accent-2),var(--danger));width:0%;transition:width 400ms ease}
+
+    /* USP */
+    .usp{display:flex;gap:14px;margin-top:18px}
+    .usp .card{flex:1;padding:14px;border-radius:10px;background:white}
+    .muted{color:var(--muted)}
+
+    /* footer */
+    footer{margin-top:40px;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.wrap{padding:16px}.logo-mark{width:40px;height:40px}}
+    /* focus styles */
+    a:focus,button:focus,textarea:focus{outline:none;box-shadow:var(--focus)}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="logo" aria-label="CivicSense AI">
+        <div class="logo-mark" aria-hidden="true">CS</div>
+        <div>
+          <div style="font-weight:700">CivicSense AI</div>
+          <div style="font-size:12px;color:var(--muted)">Smart Complaint Classification</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#demo">Request a demo</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Automate complaint handling. Increase citizen satisfaction.</h1>
+        <p class="lead">CivicSense AI uses machine learning to instantly classify complaints, predict severity, and prioritize issues — reducing manual workload and speeding up resolutions.</p>
+
+        <div class="hero-card" aria-labelledby="demo-heading">
+          <h2 id="demo-heading" style="margin-top:0">Try it now — live demo</h2>
+          <p class="muted" style="margin:0 0 12px">Paste a real complaint and see department, severity and urgency score.</p>
+
+          <div class="demo-area" id="demo-widget">
+            <label for="complaint-input" class="muted">Complaint text</label>
+            <textarea id="complaint-input" aria-label="Complaint text input" placeholder="E.g. 'No electricity in my area since last night. Please fix immediately.'"></textarea>
+            <div class="controls">
+              <button id="predict-btn">Analyze</button>
+              <button id="sample-btn" style="background:#fff;border:1px solid #e6eef2;color:var(--accent);">Use sample</button>
+              <div id="status" aria-live="polite" style="margin-left:8px;color:var(--muted);font-size:13px"></div>
+            </div>
+
+            <div id="results" class="result" aria-live="polite" style="display:none;">
+              <div class="result-row"><div style="font-weight:700">Identified Department</div><div class="badge dept" id="res-dept">-</div></div>
+              <div class="result-row"><div style="font-weight:700">Severity</div><div class="badge sev" id="res-sev">-</div></div>
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-weight:700">Urgency Score</div><div id="res-score" style="font-weight:700">- / 5</div></div>
+                <div class="urgency-bar" aria-hidden="true"><div class="urgency-fill" id="urgency-fill"></div></div>
+              </div>
+              <div style="margin-top:8px;color:var(--muted);font-size:13px">Tip: Use short phrases like "immediate", "leak", "flooding" to test different outcomes.</div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="usp" style="margin-top:14px" aria-hidden="false">
+          <div class="card"><strong>Efficiency</strong><div class="muted">Automated routing saves staff time and increases throughput.</div></div>
+          <div class="card"><strong>Consistency</strong><div class="muted">Standardized severity & urgency helps fair prioritization.</div></div>
+          <div class="card"><strong>Insight</strong><div class="muted">Dashboard analytics help identify recurring problems.</div></div>
+        </div>
+      </div>
+
+      <aside class="hero-card" style="height:100%" aria-labelledby="dashboard-heading">
+        <h3 id="dashboard-heading">Admin Dashboard (preview)</h3>
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='220' viewBox='0 0 360 220'><rect width='360' height='220' rx='12' fill='%23ffffff' stroke='%23e6eef2' /><text x='20' y='36' font-family='Inter,Arial' font-size='14' fill='%23333'>Department Counts</text><rect x='20' y='48' width='320' height='8' fill='%230f766e' rx='4'/><text x='20' y='86' font-size='14' fill='%23333'>Urgency Distribution</text><rect x='20' y='96' width='200' height='8' fill='%23ff8a00' rx='4'/></svg>" alt="Dashboard preview" style="width:100%;border-radius:8px;display:block"/>
+        <p class="muted">Interactive dashboard with filtering, sorting and time-based trends.</p>
+      </aside>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div class="muted">© CivicSense AI — Built for demo purposes</div>
+        <div style="display:flex;gap:14px"><a href="#privacy" class="muted">Privacy</a><a href="#tos" class="muted">Terms</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Accessibility helpers
+    const status = document.getElementById('status');
+    const btn = document.getElementById('predict-btn');
+    const sampleBtn = document.getElementById('sample-btn');
+    const input = document.getElementById('complaint-input');
+    const results = document.getElementById('results');
+    const resDept = document.getElementById('res-dept');
+    const resSev = document.getElementById('res-sev');
+    const resScore = document.getElementById('res-score');
+    const urgencyFill = document.getElementById('urgency-fill');
+
+    // Simple mock predictor (fallback) - replace with real API at /api/predict
+    function mockPredict(text){
+      text = (text||'').toLowerCase();
+      let dept='General'; let sev='Low'; let score=2;
+      if(/electric|power|transformer|load shedding|no electricity/.test(text)){dept='Electricity';}
+      if(/water|pipeline|tap|leak|sewage|dirty water/.test(text)){dept='Water';}
+      if(/garbage|dustbin|trash|drain/.test(text)){dept='Sanitation';}
+      if(/pothole|road|speed breaker|traffic/.test(text)){dept='Roads';}
+      if(/mosquito|dengue|fogging|disease|stray dog/.test(text)){dept='Public Health';}
+
+      if(/immediate|urgent|now|asap|emergency|flood/.test(text)){sev='High'; score=4.5}
+      else if(/week|today|since|problem|please|need/.test(text)){sev='Medium'; score=3.2}
+      else{sev='Low'; score=1.8}
+
+      // tweak for keywords
+      if(/burst|overflow|flood|accident/.test(text)){sev='High'; score=4.8}
+      return {department:dept, severity:sev, urgency_score:score};
+    }
+
+    function showResults(payload){
+      resDept.textContent = payload.department;
+      resSev.textContent = payload.severity;
+      const score = Math.max(0, Math.min(5, Number(payload.urgency_score || 0)));
+      resScore.textContent = score.toFixed(1) + ' / 5';
+      urgencyFill.style.width = (score/5*100) + '%';
+      results.style.display = 'block';
+    }
+
+    async function analyze(){
+      const text = input.value.trim();
+      if(!text){status.textContent='Please enter a complaint.'; input.focus(); return}
+      btn.setAttribute('aria-busy','true'); status.textContent='Analyzing...';
+
+      // try real backend call
+      try{
+        const resp = await fetch('/api/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text})});
+        if(resp.ok){
+          const data = await resp.json();
+          showResults(data);
+          status.textContent='Prediction ready.';
+          btn.removeAttribute('aria-busy');
+          return;
+        }
+      }catch(e){
+        // ignore and fall back to mock
+      }
+
+      // fallback
+      const fallback = mockPredict(text);
+      showResults(fallback);
+      status.textContent='(Demo) Showing local prediction — connect backend at /api/predict for live results.';
+      btn.removeAttribute('aria-busy');
+    }
+
+    btn.addEventListener('click', analyze);
+    sampleBtn.addEventListener('click', ()=>{ input.value = 'No electricity in our area since last night. Please fix this immediately.'; input.focus(); });
+
+    // keyboard-friendly: submit on ctrl+enter
+    input.addEventListener('keydown', (e)=>{ if(e.key==='Enter' && (e.ctrlKey||e.metaKey)){ analyze(); } });
+
+  </script>
+</body>
+</html>

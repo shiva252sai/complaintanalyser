@@ -1,0 +1,42 @@
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Complaint</th>
+      <th>Department</th>
+      <th>Priority</th>
+      <th>Status</th>
+      <th>Assigned To</th>
+      <th>Created</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for complaint in complaints %}
+      <tr>
+        <td>#{{ complaint.id }}</td>
+        <td>
+          <strong>{{ complaint.title }}</strong><br>
+          <span class="muted">{{ complaint.location }}</span>
+        </td>
+        <td>{{ complaint.department_name or complaint.predicted_department }}</td>
+        <td>
+          <span class="badge {{ complaint.urgency_score|priority }}">{{ complaint.severity }}</span>
+          <span class="muted">{{ "%.2f"|format(complaint.urgency_score) }}</span>
+        </td>
+        <td><span class="badge">{{ complaint.status }}</span></td>
+        <td>{{ complaint.officer_name or "Unassigned" }}</td>
+        <td>{{ complaint.created_at }}</td>
+        <td>
+          {% if g.user.role == 'citizen' %}
+            <a href="{{ url_for('citizen_complaint_detail', complaint_id=complaint.id) }}">View</a>
+          {% else %}
+            <a href="{{ url_for('officer_complaint_detail', complaint_id=complaint.id) }}">Open</a>
+          {% endif %}
+        </td>
+      </tr>
+    {% else %}
+      <tr><td colspan="8" class="muted">No complaints found.</td></tr>
+    {% endfor %}
+  </tbody>
+</table>

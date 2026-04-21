@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Smart City Complaint Portal{% endblock %}
+{% block outer %}
+<section class="hero">
+  <div class="hero-inner">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for category, message in messages %}
+          <div class="flash {{ category }}">{{ message }}</div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+    <h1>Smart City Civil Complaint Management System</h1>
+    <p>Citizens submit civic issues, the ML module predicts department, severity, and urgency, and municipal officers track every complaint through resolution.</p>
+    <div class="actions">
+      <a class="button" href="{{ url_for('register') }}">Register as Citizen</a>
+      <a class="button secondary" href="{{ url_for('login') }}">Login</a>
+    </div>
+  </div>
+</section>
+<main class="wrap">
+  <div class="grid cards">
+    <div class="stat"><span class="muted">ML Routing</span><strong>3</strong><span>Department, severity, urgency</span></div>
+    <div class="stat"><span class="muted">Roles</span><strong>3</strong><span>Citizen, officer, admin</span></div>
+    <div class="stat"><span class="muted">Workflow</span><strong>5</strong><span>Trackable complaint states</span></div>
+    <div class="stat"><span class="muted">Demo Login</span><strong>Ready</strong><span>Seeded admin and officers</span></div>
+  </div>
+</main>
+{% endblock %}
